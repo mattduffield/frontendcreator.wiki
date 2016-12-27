@@ -17,4 +17,4 @@ The screen name is an important property. **FrontEnd Creator** will use it as th
 
 Once you have saved your screen addition or modification, you will navigate immediately to the designer screen.
 
-[ <- Previous ](projects.md) | [ Home ](Home.md) | [ Next -> ](designer.md)
+[ <- Previous ](projects) | [ Home ](home) | [ Next -> ](designer)

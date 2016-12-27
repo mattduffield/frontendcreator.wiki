@@ -6,5 +6,5 @@ The following animation demonstrates launching a new browser tab to preview:
 
 ![Designer live preview](images/designer-live-preview.gif)
 
-[ <- Previous ](designer.md) | [ Home ](Home.md) | [ Next -> ](classes-attributes-styles.md)
+[ <- Previous ](designer) | [ Home ](home) | [ Next -> ](classes-attributes-styles)
 

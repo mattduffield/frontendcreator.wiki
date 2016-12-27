@@ -30,4 +30,4 @@ The following is a screen shot of the styles section:
 
 ![Designer Property Grid Styles](images/designer-property-grid-styles.png)
 
-[ <- Previous ](preview.md) | [ Home ](Home.md) | [ Next -> ](data-bind.md)
+[ <- Previous ](preview) | [ Home ](home) | [ Next -> ](data-bind)

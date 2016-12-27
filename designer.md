@@ -182,4 +182,4 @@ The following is a screen shot of the schema tab:
 
 There will be a whole section dedicated to schema and how to use it in a data-form.
 
-[ <- Previous ](screens.md) | [ Home ](Home.md) | [ Next -> ](preview.md)
+[ <- Previous ](screens) | [ Home ](home) | [ Next -> ](preview)
