@@ -20,19 +20,4 @@ Currently, FrontEnd Creator supports Twitter Bootstrap 3 for building responsive
 
 The FrontEnd Creator has been built with extensibility in mind from the ground up. Everything in this application was built using the rendering engine. In fact all screens that make up FrontEnd Creator use the rendering engine as well.
 
-Take a look at the table of contents to learn more:
-
-## Table of Contents
-* [ Login ](login.md)
-* [ Projects ](projects.md)
-* [ Screens ](screens.md)
-* [ Designer ](designer.md)
-* [ Preview ](preview.md)
-* [ Classes, Attributes, and Styles ](classes-attributes-styles.md)
-* [ Data Binding ](data-bind.md)
-* [ DataForm ](data-form.md)
-* [ Composition ](composition.md)
-* [ Notification ](notification.md)
-* [ Custom Elements ](custom-elements.md)
-
 
