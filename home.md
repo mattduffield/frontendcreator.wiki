@@ -10,11 +10,11 @@ Everything is saved as JSON and you have the ability to live preview your change
 
 The following animation shows how little work it takes to rapidly create a screen and preview it live using **FrontEnd Creator**:
 
-![Designer Animation](images/frontendcreator.gif)
+![Designer Animation](wiki/images/frontendcreator.gif)
 
-You also have the ability to edit the HTML directly and see the changes reflected in the designer tab. Finally, you have the ability to preview your changes everytime you save your work or by launching a separate tab and viewing  your changes alone.
+You also have the ability to edit the HTML directly and see the changes reflected in the designer tab. Finally, you have the ability to preview your changes every time you save your work or by launching a separate tab and viewing  your changes alone.
 
-![Designer Animation](images/frontendcreator-html.gif)
+![Designer Animation](wiki/images/frontendcreator-html.gif)
 
 ## Extensibility
 
