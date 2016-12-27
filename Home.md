@@ -2,7 +2,7 @@
 
 Building applications with Aurelia has never been so much fun and the **FrontEnd Creator** makes it even more enjoyable. The tool allows you to group your applications into projects. Within each project you have multiple screens. You are able to drag and drop standard HTML elements as well as custom elements onto the designer surface. You can then configure properties of a selected element using the dynamic property grid. 
 
-![Designer](images/designer-home)
+![Designer](images/designer-home.png)
 
 Everything is saved as JSON and you have the ability to live preview your changes immediately as well as share links for a given screen with co-workers or clients so that they can interact with your design.
 
