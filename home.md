@@ -12,10 +12,23 @@ The following animation shows how little work it takes to rapidly create a scree
 
 ![Designer Animation](images/frontendcreator.gif)
 
-You also have the ability to edit the HTML directly and see the changes reflected in the designer tab. Finally, you have the ability to preview your changes every time you save your work or by launching a separate tab and viewing  your changes alone.
+You also have the ability to edit the HTML directly and see the changes reflected in the designer tab. Finally, you have the ability to preview your changes everytime you save your work or by launching a separate tab and viewing  your changes alone.
 
 ![Designer Animation](images/frontendcreator-html.gif)
 
-Currently, FrontEnd Creator supports Twitter Bootstrap 3 for building responsive applications. Support for other frameworks will follow. It also targets Aurelia for markup and data-binding but it will be possible to use other targets such as Angular as well.
+## Extensibility
 
-The FrontEnd Creator has been built with extensibility in mind from the ground up. Everything in this application was built using the rendering engine. In fact all screens that make up FrontEnd Creator use the rendering engine as well.
+Currently, **FrontEnd Creator** supports Twitter Bootstrap 3 for building responsive applications. Support for other frameworks will follow. It also targets Aurelia for markup and data-binding but it will be possible to use other targets such as Angular as well.
+
+The **FrontEnd Creator** has been built with extensibility in mind from the ground up. Everything in this application was built using the rendering engine. In fact all screens that make up **FrontEnd Creator** use the rendering engine as well.
+
+## Next steps
+
+Currently, **FrontEnd Creator** is in a *closed alpha*. If you are interested in participating and providing feedback, please contact: <support@frontendcreator.com>
+
+Space is limited but you will have full access to the application.
+
+We are striving to make this a first class solution for building web applications.
+
+[ www.frontendcreator.com ](http://www.frontendcreator.com)
+
