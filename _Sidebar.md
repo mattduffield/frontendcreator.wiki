@@ -1,4 +1,5 @@
 ## Table of Contents
+* [ Home ](home)
 * [ Login ](login)
 * [ Projects ](projects)
 * [ Screens ](screens)
