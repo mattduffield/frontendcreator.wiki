@@ -72,6 +72,20 @@ To add an element on to the designer surface, simply click and drag the element 
 
 ![Designer toolbox](images/designer-drag-drop.gif)
 
+### Bootstrap
+
+If you selected Bootstrap as your CSS library in the Project settings, then you will see this tab. Other tabs will come as we continue to build out support for other CSS libraries.
+
+The following is a screen shot of the Bootstrap tab:
+
+![Designer components](images/designer-bootstrap.png)
+
+To add a Bootstrap component on to the designer surface, simply click and drag the element from the Bootstrap tab onto the designer surface.
+
+![Designer toolbox](images/designer-bootstrap-drag-drop.gif)
+
+*Note* You may find the designer acts strange when mixing Bootstrap with non-Bootstrap elements due to how the Bootstrap Grid works. Usually you can adjust your existing elements by adding a 'row' or 'col-...' class.
+
 ### Components
 
 The components provides a list of all of the screens that you have authored for this project. This list is exactly the same as the list on the Project Screens screen. It is available here to allow you to compose hybrid screens by adding them to the designer surface. This promotes component reuse and allows you to mitigate redundancies as much as possible. Also, notice that the icon selected when creating the screen will show up here as well.
