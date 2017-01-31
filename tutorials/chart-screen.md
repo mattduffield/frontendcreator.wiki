@@ -14,7 +14,7 @@ Let's get started.
 ![Tutorial Project Dashboard](wiki/images/tutorials/tutorial-script-properties.png)
 
 4. Next, type in the following code into the editor:
-`
+```javascript
 class ChartManager {
 
   constructor() {
@@ -69,7 +69,7 @@ class ChartManager {
     });
   }    
 }
-`
+```
 
 5. As you can see we are using a standard ES6 class. We have a helper method `loadJS` that allows us to add any JavaScript library, preferable on a CDN. When the ChartJS library loads, we then call the `chartCallback` method which does all the heavy work of creating the Chart. Take note that we are referencing a ID tag `myChart`. We will add that when we create our screen.
 
@@ -94,7 +94,7 @@ class ChartManager {
 10. Save you work.
 
 11. Click the Actions tab and enter the following code:
-`
+```javascript
 function (that, V) {
 
   function attached() {
@@ -105,7 +105,7 @@ function (that, V) {
     attached: attached
   };
 }
-`
+```
 ** We use `that` as a reference to the parent view model.
 ** Take note that all scripts are referenced from the `Script` object.
 
