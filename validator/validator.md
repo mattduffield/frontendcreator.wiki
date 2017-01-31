@@ -88,7 +88,7 @@ You now get the following error message:
 ##Documentation
 Please refer to the following documentation for more information:
 
-- [API](api.md)
+- [API](api)
   - [one](api.md#onetarget-fail)
   - [all](api.md#alltarget-fail)
   - [required](api.md#requiredtarget-fail)
