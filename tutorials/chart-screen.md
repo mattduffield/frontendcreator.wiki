@@ -76,7 +76,7 @@ class ChartManager {
 6. Click the save button and the script should now show up on the left dock-pane.
 
 7. We can now click back and then select the Screens button. Click on the plus button to add a new screen. 
-![Tutorial Project Dashboard](wiki/images/tutorials/tutorial-screen-properties.png)
+![Tutorial Project Dashboard](../images/tutorials/tutorial-screen-properties.png)
 
 **Remember** that screen names must be unique. Try to make your screen name unique by putting your initials as a prefix for the name as show above. The following is the error message you will encounter if the name has already been used.
 ![Tutorial Project Dashboard](wiki/images/tutorials/tutorial-screen-name-unique.png)
