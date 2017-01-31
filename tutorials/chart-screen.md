@@ -78,7 +78,9 @@ class ChartManager {
 7. We can now click back and then select the Screens button. Click on the plus button to add a new screen. 
 ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-screen-properties.png)
 
-**Remember** that screen names must be unique. Try to make your screen name unique by putting your initials as a prefix for the name as show above. The following is the error message you will encounter if the name has already been used.
+**Remember** that screen names must be unique. Try to make your screen name unique by putting your initials as a prefix for the name as show above. 
+
+The following is the error message you will encounter if the name has already been used.
 ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-screen-name-unique.png)
 
 8. Click save and you will now be navigated to the designer. Select the Scripts tab and then click on the plus button to add the script to the bottom of the designer as show below:
