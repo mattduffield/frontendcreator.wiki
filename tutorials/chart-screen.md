@@ -85,10 +85,10 @@ class ChartManager {
 ![Tutorial Project Dashboard](wiki/images/tutorials/tutorial-designer-add-script.png)
 
 9. Now, click on the Toolbox tab and type in the word, `canvas` to search for the Canvas. 
-- Drag the canvas onto the designer surface. 
-- Click on the Canvas to select it.
-- Under the Attributes section click the plus button and type in `id` for the name and `myChart` for the value.
-- Click the blue check button to apply the changes.
+  - Drag the canvas onto the designer surface. 
+  - Click on the Canvas to select it.
+  - Under the Attributes section click the plus button and type in `id` for the name and `myChart` for the value.
+  - Click the blue check button to apply the changes.
 ![Tutorial Project Dashboard](wiki/images/tutorials/tutorial-designer-add-canvas.png)
 
 10. Save you work.
@@ -106,8 +106,8 @@ function (that, V) {
   };
 }
 ```
-** We use `that` as a reference to the parent view model.
-** Take note that all scripts are referenced from the `Script` object.
+**Note** We use `that` as a reference to the parent view model.
+**Script** Take note that all scripts are referenced from the `Script` object.
 
 12. Save your work.
 
