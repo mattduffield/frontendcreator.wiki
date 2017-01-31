@@ -31,4 +31,4 @@ The data-form has the following attributes:
 
 **Remember** You can learn more about using the [ Validator here ](validator/validator).
 
-[ <- Previous ](data-bind) | [ Home ](home) | [ Validator ](validator/validator) | [ Next -> ](composition)
+[ <- Previous ](scripts) | [ Home ](home) | [ Validator ](validator/validator) | [ Next -> ](composition)

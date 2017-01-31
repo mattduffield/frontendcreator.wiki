@@ -79,4 +79,4 @@ The following is a screen shot of the events section:
 
 ![Designer Property Grid Events](images/designer-property-grid-events.png)
 
-[ <- Previous ](classes-attributes-styles) | [ Home ](home) | [ Next -> ](data-form)
+[ <- Previous ](classes-attributes-styles) | [ Home ](home) | [ Next -> ](scripts)

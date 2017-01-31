@@ -14,4 +14,4 @@ Every project has a project name, description, and front end target. Currently A
 
 Once you click save on a project, you will automatically launch into the Project Screens view.
 
-[ <- Previous ](login) | [ Home ](home) | [ Next -> ](screens)
+[ <- Previous ](login) | [ Home ](home) | [ Next -> ](project-dashboard)
