@@ -16,6 +16,9 @@ Ensures that the property exists.
 ####eq(target, fail)
 Ensures that the property value is equal to the target.
 
+####notEq(target, fail)
+Ensures that the property value is not equal to the target.
+
 ####min(target, fail)
 Ensures that the property value is greater than the target.
 
@@ -54,6 +57,9 @@ Ensures that the property value is an Object.
 
 ####isFunction(target, fail)
 Ensures that the property value is a Function.
+
+####isNumeric(target, fail)
+Ensures that string property value is numeric.
 
 ####phone(target, fail)
 Ensures that the property value is valid phone number.
