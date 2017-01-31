@@ -93,7 +93,7 @@ Please refer to the following documentation for more information:
   - [all](api#alltarget-fail)
   - [required](api#requiredtarget-fail)
   - [eq](api#eqtarget-fail)
-  - [notEq](api#notEqtarget-fail)
+  - [notEq](api#noteqtarget-fail)
   - [min](api#mintarget-fail)
   - [max](api#maxtarget-fail)
   - [eqLen](api#eqlentarget-fail)
