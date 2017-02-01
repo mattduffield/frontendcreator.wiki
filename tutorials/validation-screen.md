@@ -26,7 +26,7 @@ Let's get started.
 
 4. Now we are ready to start building our layout. There are a total of eight elements that we will use. We will create each individually using an animation that you can follow along.
 
-  ![Tutorial Form Animation](../wiki/images/tutorials/tutorial-validate-screen.gif)
+  ![Tutorial Form Animation](../wiki/images/tutorials/tutorial-validation-screen.gif)
 
   Here is a recap of each of the elements that were added and settings. In each element we set specific classes and styles. The following is a breakdown for each element:
 
@@ -111,6 +111,6 @@ Let's get started.
 
 11. Click on the Preview button and you should see something like the following:
 
-  ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-validation-preview.png)
+  ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-validation-preview.gif)
 
 That it! You have created your first validation form! Congratulations!
