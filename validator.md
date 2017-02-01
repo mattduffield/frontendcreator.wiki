@@ -6,7 +6,7 @@ The validator has the following properties you can set:
 
 * **data-context** - this determines the root object where validation starts.
 * **schema** - this is the object that holds the validation rules.
-* **showValidationSummary** - this specifies whether or not to display a validation summary.
+* **show-validation-summary** - this specifies whether or not to display a validation summary.
 
 
 The following is an example of the HTML markup required to get a data-form configured. If you create a new screen and select Is DataForm, then this will already be set for you:
