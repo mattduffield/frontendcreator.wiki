@@ -1,6 +1,9 @@
 #Form Screen Tutorial
 
-The following are the steps required to use **FrontEnd Creator** to create a simple hello world form with databinding.
+The following are the steps required to use **FrontEnd Creator** to create a simple hello world form with databinding. Here is a screen shot of the layout we are going to build:
+
+![Tutorial Project](../wiki/images/tutorials/tutorial-form-designer.png)
+
 
 Let's get started.
 
@@ -8,120 +11,44 @@ Let's get started.
 
   ![Tutorial Project](../wiki/images/tutorials/tutorial-project.png)
 
-2. Once you click save, you will go to the Project Dashboard. We will start with the script first.
+2. Once you click save, you will go to the Project Dashboard. We will go straight to the screens.
 
   ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-project-dashboard.png)
 
-3. Click on the Scripts button to lauch the Project Scripts editor. Here we will add our first script. Enter the following into the Script Properties pane:
+3. Click on the plus button to add a new screen.
 
-  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-script-properties.png)
-
-4. Next, type in the following code into the editor:
-  ```javascript
-  class ChartManager {
-
-    constructor() {
-      this.loadJS('https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.4.0/Chart.bundle.js', 
-        this.chartCallback, document.body);      
-    }
-    
-    loadJS(url, callback, target) {
-      let scriptTag = document.createElement('script');
-      scriptTag.src = url;
-      scriptTag.onload = callback;
-      target.appendChild(scriptTag);
-    }    
-    
-    chartCallback(e) {
-      let ctx = document.getElementById("myChart");
-      let myChart = new Chart(ctx, {
-        type: 'bar',
-        data: {
-          labels: ["Red", "Blue", "Yellow", "Green", "Purple", "Orange"],
-          datasets: [{
-            label: '# of Votes',
-            data: [4, 1, 3, 5, 2, 3],
-            backgroundColor: [
-              'rgba(255, 99, 132, 0.2)',
-              'rgba(54, 162, 235, 0.2)',
-              'rgba(255, 206, 86, 0.2)',
-              'rgba(75, 192, 192, 0.2)',
-              'rgba(153, 102, 255, 0.2)',
-              'rgba(255, 159, 64, 0.2)'
-            ],
-            borderColor: [
-              'rgba(255,99,132,1)',
-              'rgba(54, 162, 235, 1)',
-              'rgba(255, 206, 86, 1)',
-              'rgba(75, 192, 192, 1)',
-              'rgba(153, 102, 255, 1)',
-              'rgba(255, 159, 64, 1)'
-            ],
-            borderWidth: 1
-          }]
-        },
-        options: {
-          scales: {
-            yAxes: [{
-              ticks: {
-                beginAtZero:true
-              }
-            }]
-          }
-        }
-      });
-    }    
-  }
-  ```
-
-5. As you can see we are using a standard ES6 class. We have a helper method `loadJS` that allows us to add any JavaScript library, preferable on a CDN. When the ChartJS library loads, we then call the `chartCallback` method which does all the heavy work of creating the Chart. Take note that we are referencing a ID tag `myChart`. We will add that when we create our screen.
-
-6. Click the save button and the script should now show up on the left dock-pane.
-
-7. We can now click back and then select the Screens button. Click on the plus button to add a new screen.
-
-  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-screen-properties.png)
+  ![Tutorial Screen Properties](../wiki/images/tutorials/tutorial-form-screen-properties.png)
 
   **Remember** that screen names must be unique. Try to make your screen name unique by putting your initials as a prefix for the name as show above. 
 
   The following is the error message you will encounter if the name has already been used.
 
-  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-screen-name-unique.png)
+  ![Tutorial Screen Name Unique](../wiki/images/tutorials/tutorial-screen-name-unique.png)
 
-8. Click save and you will now be navigated to the designer. Select the Scripts tab and then click on the plus button to add the script to the bottom of the designer as show below:
+4. Now we are ready to start building our layout. There are a total of five elements that we will use. We will create each individually using an animation that you can follow along.
 
-  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-designer-add-script.png)
+  ![Tutorial Form Animation](../wiki/images/tutorials/tutorial-form-screen.gif)
 
-9. Now, click on the Toolbox tab and type in the word, `canvas` to search for the Canvas. 
-  - Drag the canvas onto the designer surface. 
-  - Click on the Canvas to select it.
-  - Under the Attributes section click the plus button and type in `id` for the name and `myChart` for the value.
-  - Click the blue check button to apply the changes.
+Here is a recap of each of the elements that were added and settings. In each element we set specific classes and styles. The following is a breakdown for each element:
 
-  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-designer-add-canvas.png)
+Element | Host | Class | Style
+--- | --- | --- |---
+FORM | none | full-height margin-top-10 margin-left-10 margin-right-10 | none
+FORM-GROUP | FORM | form-group | none
+LABEL | FORM-GROUP | margin-right-10 | none
+INPUT | FORM-GROUP | none | none
+BUTTON | FORM | btn btn-primary | none
 
-10. Save you work.
+## Bindings
+The following are the bindings on the elements:
 
-11. Click the Actions tab and enter the following code:
-  ```javascript
-  function (that, V) {
+Element | Attribute | Mode | Action
+--- | --- | --- |---
+INPUT | value | bind | currentItem.name
+BUTTON | click | delegate | actions.sayHello()
 
-    function attached() {
-      that.chartManager = new that.Script.ChartManager();
-    }
+Here is what your layout looks like when clicking the Preview button:
 
-   return {
-      attached: attached
-    };
-  }
-  ```
-  **Note** We use `that` as a reference to the parent view model.
-  **Script** Take note that all scripts are referenced from the `Script` object.
+![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-flexbox-preview.png)
 
-12. Save your work.
-
-13. Click on the Preview button and you should see something like the following:
-
-  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-chart-preview.png)
-
-14. Congratulations! You have finished this tutorial!!
+That it! You have created your first Flexbox layout! Congratulations!
