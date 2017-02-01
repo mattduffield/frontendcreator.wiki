@@ -40,3 +40,4 @@ ARTICLE | MAIN | flex flex-3-3 align-items-center justify-content-center | backg
 ASIDE | MAIN | flex flex-1-1 | background-color: mistyrose;
 FOOTER | DIV | flex flex-0-0 justify-content-end | background-color: lightgreen;
 
+That it! You have created your first Flexbox layout! Congratulations!
