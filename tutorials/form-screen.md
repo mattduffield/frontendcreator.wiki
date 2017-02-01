@@ -31,13 +31,13 @@ Let's get started.
 
   Here is a recap of each of the elements that were added and settings. In each element we set specific classes and styles. The following is a breakdown for each element:
 
-  Element | Host | Class | Style
+  Element | Host | Class | Content
   --- | --- | --- |---
-  FORM | none | full-height margin-top-10 margin-left-10 margin-right-10 | none
-  FORM-GROUP | FORM | form-group | none
-  LABEL | FORM-GROUP | margin-right-10 | none
-  INPUT | FORM-GROUP | none | none
-  BUTTON | FORM | btn btn-primary | none
+  FORM | none | full-height margin-top-10 margin-left-10 margin-right-10 | 
+  FORM-GROUP | FORM | form-group | 
+  LABEL | FORM-GROUP | margin-right-10 | Enter your name
+  INPUT | FORM-GROUP | none | 
+  BUTTON | FORM | btn btn-primary | Say Hello
 
   ## Bindings
   The following are the bindings on the elements:
