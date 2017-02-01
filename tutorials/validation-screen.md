@@ -102,7 +102,7 @@ Let's get started.
 
 10. Click on the Schema tab and enter the following JSON:
 
-  ```json
+  ```javascript
   {
     "email": V.all([V.required(), V.email(null, "Not a valid email.")]),
     "age": V.all([V.required(), V.isNumeric(null, "Not a valid number.")])
