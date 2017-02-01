@@ -29,26 +29,47 @@ Let's get started.
 
   ![Tutorial Form Animation](../wiki/images/tutorials/tutorial-form-screen.gif)
 
-Here is a recap of each of the elements that were added and settings. In each element we set specific classes and styles. The following is a breakdown for each element:
+  Here is a recap of each of the elements that were added and settings. In each element we set specific classes and styles. The following is a breakdown for each element:
 
-Element | Host | Class | Style
---- | --- | --- |---
-FORM | none | full-height margin-top-10 margin-left-10 margin-right-10 | none
-FORM-GROUP | FORM | form-group | none
-LABEL | FORM-GROUP | margin-right-10 | none
-INPUT | FORM-GROUP | none | none
-BUTTON | FORM | btn btn-primary | none
+  Element | Host | Class | Style
+  --- | --- | --- |---
+  FORM | none | full-height margin-top-10 margin-left-10 margin-right-10 | none
+  FORM-GROUP | FORM | form-group | none
+  LABEL | FORM-GROUP | margin-right-10 | none
+  INPUT | FORM-GROUP | none | none
+  BUTTON | FORM | btn btn-primary | none
 
-## Bindings
-The following are the bindings on the elements:
+  ## Bindings
+  The following are the bindings on the elements:
 
-Element | Attribute | Mode | Action
---- | --- | --- |---
-INPUT | value | bind | currentItem.name
-BUTTON | click | delegate | actions.sayHello()
+  Element | Attribute | Mode | Action
+  --- | --- | --- |---
+  INPUT | value | bind | currentItem.name
+  BUTTON | click | delegate | actions.sayHello()
 
-Here is what your layout looks like when clicking the Preview button:
+5. Save you work.
 
-![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-flexbox-preview.png)
+6. Click the Actions tab and enter the following code:
 
-That it! You have created your first Flexbox layout! Congratulations!
+  ```javascript
+  function (that, V) {
+
+    function sayHello(e) {
+      alert(`Hello ${that.currentItem.name}!`);
+    }
+
+   return {
+      sayHello: sayHello
+    };
+  }
+  ```
+
+  **Note** We use `that` as a reference to the parent view model.
+
+7. Save your work.
+
+8. Click on the Preview button and you should see something like the following:
+
+  ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-flexbox-preview.png)
+
+That it! You have created your first form with bindings! Congratulations!
