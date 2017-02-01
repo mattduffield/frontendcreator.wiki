@@ -13,4 +13,5 @@
 * [ Composition ](composition)
 * [ Notification ](notification)
 * [ Custom Elements ](custom-elements)
+* [ Flexbox ](flexbox)
 * [ Tutorials ](tutorials/tutorials)
