@@ -33,10 +33,10 @@ Let's get started.
 
   Element | Host | Class | Content
   --- | --- | --- |---
-  FORM | none | full-height margin-top-10 margin-left-10 margin-right-10 | 
+  FORM |  | full-height margin-top-10 margin-left-10 margin-right-10 | 
   FORM-GROUP | FORM | form-group | 
   LABEL | FORM-GROUP | margin-right-10 | Enter your name
-  INPUT | FORM-GROUP | none | 
+  INPUT | FORM-GROUP |  | 
   BUTTON | FORM | btn btn-primary | Say Hello
 
   ## Bindings
