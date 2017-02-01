@@ -111,6 +111,6 @@ Let's get started.
 
 11. Click on the Preview button and you should see something like the following:
 
-  ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-validate-preview.png)
+  ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-validation-preview.png)
 
 That it! You have created your first validation form! Congratulations!
