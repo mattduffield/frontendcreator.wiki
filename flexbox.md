@@ -71,7 +71,7 @@ Consider the following layout. It is possible to create this and with very littl
 
 ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-flexbox-preview.png)
 
-If you are interested in building the previous layout using Flexbox, you can go to the tutorial [ Flexbox Tutorial ](tutorials/flexbox-screen).
+If you are interested in building the previous layout using Flexbox, you can go to the tutorial [ Flexbox Tutorial ](flexbox-screen).
 
 ### Note
 Please refer to Flexbox documentation online for further understanding and usage of all the settings.
