@@ -10,6 +10,7 @@
 * [ Data Binding ](data-bind)
 * [ Scripts ](scripts)
 * [ DataForm ](data-form)
+* [ Validator ](validator)
 * [ Composition ](composition)
 * [ Notification ](notification)
 * [ Custom Elements ](custom-elements)
