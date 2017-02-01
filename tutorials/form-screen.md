@@ -1,6 +1,6 @@
 #Form Screen Tutorial
 
-The following are the steps required to use **FrontEnd Creator** and build a chart. It will make use of the Scripts capability as well as load the ChartJS library on demand.
+The following are the steps required to use **FrontEnd Creator** to create a simple hello world form with databinding.
 
 Let's get started.
 
