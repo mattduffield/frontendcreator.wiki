@@ -4,3 +4,18 @@ Layout has always been a challenge with CSS forcing you to write an enormous amo
 
 ![Tutorial Flexbox](../wiki/images/tutorials/tutorial-flexbox.png)
 
+Let's get started.
+
+1. Start by creating a project called, `Tutorial Project`. Add any description and left the rest of the properties with their default values. Your screen should look like the following:
+
+  ![Tutorial Project](../wiki/images/tutorials/tutorial-project.png)
+
+2. Once you click save, you will go to the Project Dashboard. We will go straight to the screens.
+
+  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-project-dashboard.png)
+
+3. Click on the plus button to add a new screen.
+
+  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-flexbox-screen-properties.png)
+
+4. 
