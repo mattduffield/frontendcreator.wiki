@@ -26,7 +26,7 @@ Let's get started.
 
 4. Now we are ready to start building our layout. There are a total of seven elements that we will use. We will create each individually using an animation that you can follow along.
 
-  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-screen-name-unique.png)
+  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-flexbox-screen-.gif)
 
 Here is a recap of each of the elements that were added and settings. In each element we set specific classes and styles. The following is a breakdown for each element:
 
