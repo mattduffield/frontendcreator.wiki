@@ -18,4 +18,25 @@ Let's get started.
 
   ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-flexbox-screen-properties.png)
 
-4. 
+  **Remember** that screen names must be unique. Try to make your screen name unique by putting your initials as a prefix for the name as show above. 
+
+  The following is the error message you will encounter if the name has already been used.
+
+  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-screen-name-unique.png)
+
+4. Now we are ready to start building our layout. There are a total of seven elements that we will use. We will create each individually using an animation that you can follow along.
+
+  ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-screen-name-unique.png)
+
+Here is a recap of each of the elements that were added and settings. In each element we set specific classes and styles. The following is a breakdown for each element:
+
+Element | Host | Class | Style
+--- | --- | --- |---
+DIV | none | flex flex-direction-column full-height | none
+HEADER | DIV | flex flex-0-0 | background-color: lightblue;
+MAIN | DIV | flex flex-1-1 | none
+SIDEBAR | MAIN | flex flex-1-1 justify-content-center | background-color: orange;
+ARTICLE | MAIN | flex flex-3-3 align-items-center justify-content-center | background-color: cornsilk;
+ASIDE | MAIN | flex flex-1-1 | background-color: mistyrose;
+FOOTER | DIV | flex flex-0-0 justify-content-end | background-color: lightgreen;
+
