@@ -68,8 +68,20 @@ Let's get started.
 
 7. Save your work.
 
-8. Click on the Preview button and you should see something like the following:
+8. Click the Data tab and enter the following JSON:
 
-  ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-flexbox-preview.png)
+  ```json
+  {
+    "currentItem": {
+      "name": ""
+    }
+  }
+  ```
+
+9. Save your work.
+
+10. Click on the Preview button and you should see something like the following:
+
+  ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-form-preview.png)
 
 That it! You have created your first form with bindings! Congratulations!
