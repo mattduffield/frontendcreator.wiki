@@ -32,9 +32,9 @@ Here is a recap of each of the elements that were added and settings. In each el
 
 Element | Host | Class | Style
 --- | --- | --- |---
-DIV | none | flex flex-direction-column full-height | none
+DIV |  | flex flex-direction-column full-height | 
 HEADER | DIV | flex flex-0-0 | background-color: lightblue;
-MAIN | DIV | flex flex-1-1 | none
+MAIN | DIV | flex flex-1-1 | 
 SIDEBAR | MAIN | flex flex-1-1 justify-content-center | background-color: orange;
 ARTICLE | MAIN | flex flex-3-3 align-items-center justify-content-center | background-color: cornsilk;
 ASIDE | MAIN | flex flex-1-1 | background-color: mistyrose;
