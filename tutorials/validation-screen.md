@@ -41,6 +41,14 @@ Let's get started.
   INPUT | FORM-GROUP | form-control | 
   BUTTON | FORM | btn btn-primary | Submit
 
+  ## Attributes
+  The following are the bindings on the elements:
+
+  Element | Name | Value
+  --- | --- | --- |---
+  FORM | validator | data-context.bind: currentItem; schema.bind: schema; 
+  FORM | data-context | dataContext
+
   ## Bindings
   The following are the bindings on the elements:
 
