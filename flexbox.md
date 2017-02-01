@@ -65,6 +65,8 @@ The following is a listing of the child level CSS classes:
 .align-self-stretch { align-self: stretch; }
 ```
 
+The `.flex-?-?` classes are simply a shorthand for specifying the grow, shrink, and size capabilities of the child.
+
 It is possible to achieve grid layouts like Twitter Bootstrap or Foundation Zurb by simply applying the right set of classes. It is even easier to use Flexbox for layout that are more complex then a simple grid formation.
 
 Consider the following layout. It is possible to create this and with very little amount of HTML and CSS.
