@@ -18,12 +18,6 @@ Let's get started.
 
   ![Tutorial Screen Properties](../wiki/images/tutorials/tutorial-flexbox-screen-properties.png)
 
-  **Remember** that screen names must be unique. Try to make your screen name unique by putting your initials as a prefix for the name as show above. 
-
-  The following is the error message you will encounter if the name has already been used.
-
-  ![Tutorial Screen Name Unique](../wiki/images/tutorials/tutorial-screen-name-unique.png)
-
 4. Now we are ready to start building our layout. There are a total of seven elements that we will use. We will create each individually using an animation that you can follow along.
 
   ![Tutorial Flexbox Animation](../wiki/images/tutorials/tutorial-flexbox-screen.gif)
@@ -40,7 +34,9 @@ ARTICLE | MAIN | flex flex-3-3 align-items-center justify-content-center | backg
 ASIDE | MAIN | flex flex-1-1 | background-color: mistyrose;
 FOOTER | DIV | flex flex-0-0 justify-content-end | background-color: lightgreen;
 
-Here is what your layout looks like when clicking the Preview button:
+5. Save you work.
+
+6. Click on the Preview button and you should see your layout like the following:
 
 ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-flexbox-preview.png)
 

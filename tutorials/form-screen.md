@@ -19,12 +19,6 @@ Let's get started.
 
   ![Tutorial Screen Properties](../wiki/images/tutorials/tutorial-form-screen-properties.png)
 
-  **Remember** that screen names must be unique. Try to make your screen name unique by putting your initials as a prefix for the name as show above. 
-
-  The following is the error message you will encounter if the name has already been used.
-
-  ![Tutorial Screen Name Unique](../wiki/images/tutorials/tutorial-screen-name-unique.png)
-
 4. Now we are ready to start building our layout. There are a total of five elements that we will use. We will create each individually using an animation that you can follow along.
 
   ![Tutorial Form Animation](../wiki/images/tutorials/tutorial-form-screen.gif)
@@ -45,6 +39,12 @@ Let's get started.
   Element | Attribute | Mode | Action
   --- | --- | --- |---
   INPUT | value | bind | currentItem.name
+
+  ## Events
+  The following are the events on the elements:
+
+  Element | Attribute | Mode | Action
+  --- | --- | --- |---
   BUTTON | click | delegate | actions.sayHello()
 
 5. Save you work.
