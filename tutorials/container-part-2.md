@@ -52,4 +52,4 @@ Let's get started.
 
 That it! You have completed part 2! Congratulations!
 
-[ Tutorials ](tutorials/tutorials) | [ Next -> ](tutorials/container-part-3)
+[ Tutorials ](tutorials/tutorials) | [ Next -> ](container-part-3)
