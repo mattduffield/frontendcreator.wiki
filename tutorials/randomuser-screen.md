@@ -64,7 +64,7 @@ Let's get started.
     <style>
       .users {
         display: flex;
-        flex-flow: row wrap;
+        flex-flow: column wrap;
         justify-content: center;
         align-items: center;
         height: 100%;
@@ -78,7 +78,7 @@ Let's get started.
         background-color: white;
         border-radius: 5px;
         height: 200px;
-        width: 175px;
+        width: 185px;
         padding: 10px;
         margin: 15px;
       }
