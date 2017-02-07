@@ -8,3 +8,4 @@ The following is a list of the tutorials available:
   - [Flexbox Screen](flexbox-screen)
   - [Container - Part 1](container-part-1)
   - [Container - Part 2](container-part-2)
+  - [Container - Part 3](container-part-3)

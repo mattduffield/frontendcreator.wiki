@@ -30,3 +30,6 @@ Let's get started.
   ![Tutorial Container Preview](../wiki/images/tutorials/tutorial-container-panel-preview.gif)
 
 That it! You have completed part 3! Congratulations!
+
+[ Tutorials ](tutorials/tutorials)
+

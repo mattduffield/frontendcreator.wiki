@@ -51,3 +51,5 @@ Let's get started.
   ![Tutorial Container Preview](../wiki/images/tutorials/tutorial-panel-preview.gif)
 
 That it! You have completed part 2! Congratulations!
+
+[ Tutorials ](tutorials/tutorials) | [ Next -> ](tutorials/container-part-3)
