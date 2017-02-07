@@ -19,25 +19,60 @@ Let's get started.
 
   ![Tutorial Container Properties](../wiki/images/tutorials/tutorial-container-properties.png)
 
-4. Now we are ready to start building our layout. There are a total of five elements that we will use. We will create each individually using an animation that you can follow along.
+4. Now we are ready to start building our layout. Click on the HTML tab and replace the following snippet in the editor. 
 
-  ![Tutorial Container Animation](../wiki/images/tutorials/tutorial-form-screen.gif)
+  ```html
+  <div class="drag-container drag-item holy-grail flex-column full-height">
+    <style>
+      .holy-grail header { background-color: black; color: white; }
+      .holy-grail sidebar { background-color: orange; }
+      .holy-grail article { background-color: darkgray; }
+      .holy-grail aside { background-color: orange; }
+      .holy-grail footer { background-color: black; color: white; }
+    </style>
+    <header class="drag-container drag-item flex-row-none padding-10">
+      header content here...
+    </header>
+    <main class="drag-container drag-item flex-row-1">
+      <sidebar tag="left-pane" class="flex-row-1 min-max-width-400 margin-15" id="sidebar-tab">
+        sidebar content here...
+      </sidebar>
+      <div tag="tab-header" class="flex-none tab-header margin-right-10 width-40" click.delegate="actions.toggleSidebar()">
+        <span class="vertical-text">Left tab</span>
+      </div>
+      <article class="drag-container drag-item flex-row-3 align-items-center justify-content-center">
+        main content here...
+      </article>
+      <div tag="tab-header" class="flex-none tab-header margin-left-10 width-40" click.delegate="actions.toggleAside()">
+        <span class="vertical-text">Right tab</span>
+      </div>
+      <aside tag="right-pane" class="flex-row-1 min-max-width-400 margin-15" id="aside-tab">
+        aside content here...
+      </aside>
+    </main>
+    <footer class="drag-container drag-item flex-row-none justify-content-end padding-10">
+      footer content here...
+    </footer>
+  </div>
+  ```
+
+  Before we move on, notice how we are using inline styles to help us with styling this page. We could have taken this further and replaced some of the classes that we have on the elements. Just remember that you can do this either by setting the style attribute on the element itself or by providing some CSS. Both of these approaches do no require any interpolation or bindings.
 
   Here is a recap of each of the elements that were added and settings. In each element we set specific classes and styles. The following is a breakdown for each element:
 
-  Element | Host | Class | Style
+  Element | Host | Class 
   --- | --- | --- |---
-  DIV |  | flex-column full-height | 
-  HEADER | DIV | flex-row-none | background-color: lightblue;
-  MAIN | DIV | flex-row-1 | 
-  SIDEBAR | MAIN | flex-row-1 min-max-width-400 margin-15 | background-color: orange;
-  DIV | MAIN | flex-none tab-header margin-right-10 width-40 | 
-  DIV | DIV | vertical-text | 
-  ARTICLE | MAIN | flex-row-3 align-items-center justify-content-center | background-color: cornsilk;
-  DIV | MAIN | flex-none tab-header margin-left-10 width-40 | 
-  DIV | DIV | vertical-text | 
-  ASIDE | MAIN | flex-row-1 min-max-width-400 margin-15 | background-color: mistyrose;
-  FOOTER | DIV | flex-row-none justify-content-end | background-color: lightgreen;
+  DIV |  | flex-column full-height
+  HEADER | DIV | flex-row-none
+  MAIN | DIV | flex-row-1
+  SIDEBAR | MAIN | flex-row-1 min-max-width-400 margin-15
+  DIV | MAIN | flex-none tab-header margin-right-10 width-40
+  DIV | DIV | vertical-text
+  ARTICLE | MAIN | flex-row-3 align-items-center justify-content-center
+  DIV | MAIN | flex-none tab-header margin-left-10 width-40
+  DIV | DIV | vertical-text
+  ASIDE | MAIN | flex-row-1 min-max-width-400 margin-15
+  FOOTER | DIV | flex-row-none justify-content-end
 
   Element | Host | Content
   --- | --- | ---
@@ -100,4 +135,4 @@ Let's get started.
 
   ![Tutorial Container Preview](../wiki/images/tutorials/tutorial-container-preview.gif)
 
-That it! You have created your first form with bindings! Congratulations!
+That it! You have completed part 1! Congratulations!
