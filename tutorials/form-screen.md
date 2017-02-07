@@ -85,3 +85,6 @@ Let's get started.
   ![Tutorial Flexbox Preview](../wiki/images/tutorials/tutorial-form-preview.png)
 
 That it! You have created your first form with bindings! Congratulations!
+
+[ Tutorials ](tutorials/tutorials)
+

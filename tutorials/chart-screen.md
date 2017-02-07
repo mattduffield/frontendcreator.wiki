@@ -78,11 +78,11 @@ Let's get started.
 
 6. Click the save button and the script should now show up on the left dock-pane.
 
-7. We can now click back and then select the Screens button. Click on the plus button to add a new screen.
+7. We can now click the Back button and then select the Screens button. Click on the plus button to add a new screen.
 
   ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-screen-properties.png)
 
-8. Click save and you will now be navigated to the designer. Select the Scripts tab and then click on the plus button to add the script to the bottom of the designer as show below:
+8. Click save and you will now be navigated to the designer. Select the Scripts tab and then click on the plus button to add the ChartManager script to the bottom of the designer as show below:
 
   ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-designer-add-script.png)
 
@@ -119,3 +119,6 @@ Let's get started.
   ![Tutorial Project Dashboard](../wiki/images/tutorials/tutorial-chart-preview.png)
 
 14. Congratulations! You have finished this tutorial!!
+
+[ Tutorials ](tutorials/tutorials)
+

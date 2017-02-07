@@ -55,4 +55,17 @@ Once you save, you can then click on the Preview button and should get the follo
 ### Note
 The script name is an important property. It is used as the name that is attached to the `Script` object for reference in your Actions tab. Therefore, it is important to be sure that you have a valid name entry.
 
+## Dependency Inject
+
+Let's look at another use case. Say you want to use Aurelia's Event Aggregator and need it injected into your custom class. You can do this by simply adding the `@inject(...)` decorator above your class.
+
+```javascript
+@inject(HttpClient)
+class MyClass {
+  constructor(http) {
+    this.http = http;
+  }
+}
+```
+
 [ <- Previous ](data-bind) | [ Home ](home) | [ Next -> ](data-form)
