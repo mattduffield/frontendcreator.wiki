@@ -21,7 +21,7 @@ Let's get started.
 
 4. The next steps is best shown with video and audio. We will simply be dragging our two previously created components and adjusting a few minor settings. Follow the steps here:
 
-  ![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/oFCp5eumpW4/0.jpg)](http://www.youtube.com/watch?v=oFCp5eumpW4)
+  [![IMAGE Container Tutorial - Part 3](http://img.youtube.com/vi/oFCp5eumpW4/0.jpg)](http://www.youtube.com/watch?v=oFCp5eumpW4)
 
 5. Save you work.
 
