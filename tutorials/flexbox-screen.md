@@ -26,13 +26,13 @@ Here is a recap of each of the elements that were added and settings. In each el
 
 Element | Host | Class | Style
 --- | --- | --- |---
-DIV |  | flex flex-direction-column full-height | 
-HEADER | DIV | flex flex-0-0 | background-color: lightblue;
-MAIN | DIV | flex flex-1-1 | 
-SIDEBAR | MAIN | flex flex-1-1 justify-content-center | background-color: orange;
-ARTICLE | MAIN | flex flex-3-3 align-items-center justify-content-center | background-color: cornsilk;
-ASIDE | MAIN | flex flex-1-1 | background-color: mistyrose;
-FOOTER | DIV | flex flex-0-0 justify-content-end | background-color: lightgreen;
+DIV |  | flex-column full-height | 
+HEADER | DIV | flex-row-none | background-color: lightblue;
+MAIN | DIV | flex-row-1 | 
+SIDEBAR | MAIN | flex-row-1 justify-content-center | background-color: orange;
+ARTICLE | MAIN | flex-row-3 align-items-center justify-content-center | background-color: cornsilk;
+ASIDE | MAIN | flex-row-1 | background-color: mistyrose;
+FOOTER | DIV | flex-row-none justify-content-end | background-color: lightgreen;
 
 5. Save you work.
 

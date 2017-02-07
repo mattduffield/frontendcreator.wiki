@@ -26,7 +26,7 @@ Let's get started.
 
   Element | Host | Class | Content
   --- | --- | --- |---
-  FORM |  | full-height margin-top-15 margin-left-15 margin-right-15 | 
+  FORM |  | full-height padding-15 | 
   FORM-GROUP | FORM | form-group | 
   LABEL | FORM-GROUP |  | Email
   INPUT | FORM-GROUP | form-control | 

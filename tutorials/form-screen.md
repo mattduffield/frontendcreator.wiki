@@ -27,7 +27,7 @@ Let's get started.
 
   Element | Host | Class | Content
   --- | --- | --- |---
-  FORM |  | full-height margin-top-10 margin-left-10 margin-right-10 | 
+  FORM |  | full-height padding-15 | 
   FORM-GROUP | FORM | form-group | 
   LABEL | FORM-GROUP | margin-right-10 | Enter your name
   INPUT | FORM-GROUP |  | 
