@@ -24,7 +24,7 @@ The **FrontEnd Creator** has been built with extensibility in mind from the grou
 
 ## Next steps
 
-Currently, **FrontEnd Creator** is in a *closed alpha*. If you are interested in participating and providing feedback, please contact: <support@frontendcreator.com>
+Currently, **FrontEnd Creator** is in a *closed alpha*. The closed alpha is now full. We will open it up again when we move to beta.
 
 Space is limited but you will have full access to the application.
 
