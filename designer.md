@@ -31,7 +31,7 @@ Here are the capabilities of the header:
 
 ![Designer User Settings dialog](images/designer-user-settings.png)
 
-## Footer
+## Footer (Currently disabled)
 
 The footer provides a menu. You can jump back to projects or any other applications that are available to you. The following is a screen shot of the footer in action:
 

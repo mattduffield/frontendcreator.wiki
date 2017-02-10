@@ -13,7 +13,7 @@ You will need a username and password. Please contact <support@frontendcreator.c
 If you don't have a username and password, you can request one by clicking on the register link on the login screen.
 
 ## Advanced
-If have signed up for multiple tiers, you will also be prompted with a dialog asking you which database you wish to select for your work. By default, all users will share the same database. 
+If you have signed up for multiple tiers, you will also be prompted with a dialog asking you which database you wish to select for your work. By default, all users will share the same database. 
 
 ![Database selector](images/database-selector.png)
 
@@ -26,4 +26,11 @@ It is possible to log out at any time after you have authenticated. Every screen
 
 It is from this dialog that you can log out. You will also be able to verify the database and launch help documentation.
 
-[ <- Previous ](home) | [ Next -> ](projects)
+You will also see a Feedback link. If you click on the link you will be presented with the following dialog:
+
+![Feedback dialog](images/feedback-dialog.png)
+
+You can determine what type of feedback as well as a description. Clicking the Submit button will persist the information to the database.
+
+
+[ Home ](home) | [ Next -> ](projects)
