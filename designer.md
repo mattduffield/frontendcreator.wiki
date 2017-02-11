@@ -72,6 +72,8 @@ To add an element on to the designer surface, simply click and drag the element 
 
 ![Designer toolbox](images/designer-drag-drop.gif)
 
+You will notice that if you have anything selected in the designer that you will not be able to drag anything until you deselect the element.
+
 ### Bootstrap
 
 If you selected Bootstrap as your CSS library in the Project settings, then you will see this tab. Other tabs will come as we continue to build out support for other CSS libraries.
