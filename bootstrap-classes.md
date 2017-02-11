@@ -1,6 +1,6 @@
 # Bootstrap Classes
 
-The following is a list of all the classes that are currently provided in the autocomplete input element. Please refer to Twitter Bootstrap for what each class does:
+The following is a list of all the classes that are currently provided in the autocomplete input element. Please refer to **Twitter Bootstrap** for what each class does:
 
 * col-xs-1
 * col-xs-2

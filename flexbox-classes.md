@@ -1,6 +1,6 @@
 # Flexbox Classes
 
-The following is a table of all the classes that are currently provided in the autocomplete input element. Please refer to CSS documentation on what each of the CSS properties do:
+The following is a table of all the Flexbox related classes that are currently provided in the autocomplete input element. Please refer to CSS documentation on what each of the CSS properties do:
 
 Class Name | CSS 
 --- | --- 
@@ -134,6 +134,6 @@ align-self-center | { align-self: center; }
 align-self-baseline | { align-self: baseline; }
 align-self-stretch | { align-self: stretch; }
 
-You can still type in whatever class you like. This is just an added convenience to help you see what is available. This list will grow as we continue to add the classes to our database.
+You can still type in whatever class you like. This is just an added convenience to help you see what is available.
 
 [ <- Back ](classes-attributes-styles) | [ Home ](home)
