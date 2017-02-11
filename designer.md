@@ -29,7 +29,7 @@ Here are the capabilities of the header:
 * **Export button** - this will allow you to export the screen as a view (.html) and view-model (.js) file for you to play with outside the tool.
 * **User button** - this will allow you to logout and see the database you are currently connected to. It also provides a link to help documentation.
 
-![Designer User Settings dialog](images/designer-user-settings.png)
+![Designer User Settings dialog](images/user-settings-dialog.png)
 
 ## Footer (Currently disabled)
 
@@ -39,9 +39,9 @@ The footer provides a menu. You can jump back to projects or any other applicati
 
 ## Left Dock Pane
 
-The left dock pane contains the Toolbox and Components tabs. You can collapse the pane so that you have more surface to work on as well.
+The left dock pane contains the Toolbox and Components tabs. It will also display the Bootstrap tab if you selected it at the project level. You can collapse the pane so that you have more surface to work on as well.
 
-You can open/close the dock pane by clicking on the hamburger icon. The following animation shows how you can toggle the left dock pane:
+You can open/close the dock pane by clicking along the vertical column where the vertical text "Toolbar" is displayed. The following animation shows how you can toggle the left dock pane:
 
 ![Designer left dock pane](images/designer-left-dock-pane.gif)
 
