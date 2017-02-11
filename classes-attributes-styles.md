@@ -4,7 +4,7 @@ The property grid tries to provide a quick means for modifying classes and attri
 
 ## Classes
 
-The Classes section is used to add and remove classes from a given element. You can either click in the control for a dropdown to appear or you can type a class in the input element. If you use the dropdown and select an element, you must click on the blue apply button to apply your changes to the element. Otherwise, you can simply hit enter in the input element to add the class directly to the selected element in the designer.
+The Classes section is used to add and remove classes from a given element. You can either click in the control for a dropdown to appear or you can type a class in the input element. If you use the dropdown and select an element, you must click on the blue apply button to apply your changes to the element. Otherwise, you can simply hit enter in the input element to add the class directly to the selected element in the designer. The same is true when you remove a class or all the classes, you much click on the blue apply button to apply your changes to the element.
 
 The following is a screen shot of the classes section:
 
@@ -14,6 +14,7 @@ This is a screen shot of the dropdown for selecting an existing class. The conte
 
 ![Designer Property Grid Classes](images/designer-property-grid-classes-dropdown.png)
 
+For a list of Bootstrap classes provided see [ Bootstrap Classes ](bootstrap-classes)
 
 ### Attributes
 
