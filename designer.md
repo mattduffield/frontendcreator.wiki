@@ -127,7 +127,7 @@ The following is a screen shot of the settings tab:
 
 ![Designer settings](images/designer-settings.png)
 
-The screen name is an important property. **FrontEnd Creator** will use it as the dynamic route when you preview your work. Therefore, it is important to be sure that you have a valid name entry. It is best not to put any spaces or special characters in the name.
+Aside from the same information you provided when creating the screen, you now have a screen ID, screen scripts, and screen styles. **FrontEnd Creator** uses the screen ID as part of the dynamic route for when you preview your work. You also have the ability to select any scripts and styles that you have authored at the project level.
 
 ### Preview
 
