@@ -14,7 +14,8 @@ This is a screen shot of the dropdown for selecting an existing class. The conte
 
 ![Designer Property Grid Classes](images/designer-property-grid-classes-dropdown.png)
 
-For a list of Bootstrap classes provided see [ Bootstrap Classes ](bootstrap-classes)
+* For a list of Bootstrap classes provided see [ Bootstrap Classes ](bootstrap-classes)
+* For a list of Flexbox classes provided see [ Flexbox Classes ](flexbox-classes)
 
 ### Attributes
 

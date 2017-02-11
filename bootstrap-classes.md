@@ -1,6 +1,6 @@
 # Bootstrap Classes
 
-The following table is a list of all the classes that are currently provided in the autocomplete input element:
+The following is a list of all the classes that are currently provided in the autocomplete input element. Please refer to Twitter Bootstrap for what each class does:
 
 * col-xs-1
 * col-xs-2
@@ -111,4 +111,6 @@ The following table is a list of all the classes that are currently provided in 
 * btn-danger
 * btn-link
 
-This list will grow as we continue to add the classes to our database.
+You can still type in whatever class you like. This is just an added convenience to help you see what is available. This list will grow as we continue to add the classes to our database.
+
+[ <- Back ](classes-attributes-styles) | [ Home ](home)
