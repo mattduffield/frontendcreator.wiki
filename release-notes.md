@@ -1,0 +1,26 @@
+#Release Notes
+
+##0.9.7
+- In the designer, the Properties Grid is now clear out when a selected item is deleted
+
+
+##0.9.6
+- The scripts tab in the designer has been removed and added as a multi-select to Settings
+- The selected scripts footer in the designer has been removed in favor of the multi-select under the Settings
+- Added a new Styles editor, this allows for creating your own CSS classes
+- Added styles multi-select in the designer under the Settings
+- Added a feedback link from the User button dialog
+- Added a feedback dialog that stores user feedback to backend
+- In the designer, the Toolbox, Bootstrap (optional), and Components tabs become disabled when an item is selected in the designer
+- In the designer, the Properties Grid is now cleared out when no item is selected
+
+##0.9.5
+- Added a new three part tutorial on building a container with sliding panels. It is the same style in which the designer has been built. This tutorial showcases some of the powerful features you can do with Aurelia and composition. It also demonstrates how you can inline styles in your own screens and components.
+- Updated the existing tutorials to reflect some changes with classes that are provided in the Property Grid for autocomplete. They mainly focus around Flexbox and Layout classes.
+- Added the ability to perform dependency injection on Scripts. You can now create ES6 Classes and those can be marked up with the decorator '@inject(...)'. These classes are save along with your screens and when a screen is loaded, it checks to see if any scripts are needed. When a script is loaded, it first injects any dependencies before returning you a new object.
+
+##0.9.4
+- Refactored multi-selector custom element for designer
+- Added Flexbox CSS classes
+- Added Layout CSS classes
+- Adjusted all routing to no longer require unique screen names. Now based on unique ID
