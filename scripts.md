@@ -99,6 +99,6 @@ Notifier | References Notifier
 
 This list will continue to grow as we add more support.
 
-Refer to the [ REST API Screen Tutorial ](tutorials/randomuser-screen) for tutorial on doing this.
+Refer to the [ REST API Screen Tutorial ](tutorials/randomuser-screen) for tutorial on using dependency injection with your own scripts.
 
 [ <- Previous ](data-bind) | [ Home ](home) | [ Next -> ](data-form)
