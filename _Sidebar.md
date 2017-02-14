@@ -18,4 +18,4 @@
 * [ Custom Elements ](custom-elements)
 * [ Flexbox ](flexbox)
 * [ Tutorials ](tutorials/tutorials)
-* [ CSS Classes ](css-classes/css)
+* [ CSS Classes ](css/css)
