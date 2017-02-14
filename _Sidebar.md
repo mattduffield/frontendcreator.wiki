@@ -1,4 +1,5 @@
 ## Table of Contents
+* [ Release Notes ](release-notes)
 * [ Home ](home)
 * [ Login ](login)
 * [ Projects ](projects)

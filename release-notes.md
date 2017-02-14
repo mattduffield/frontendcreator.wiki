@@ -2,7 +2,17 @@
 
 ##0.9.7
 - In the designer, the Properties Grid is now clear out when a selected item is deleted
-
+- Removed `Save As` button from designer
+- Added `Clone` button to individual screen item on the Screens page. Clicking the button launches a dialog window to allow the user to provide new properties
+- Added `Preview` button to individual screen item on the Screens page. Click the button opens a new tab for previewing the corresponding screen
+- Added implicit save to Back button on the Designer
+- Added implicit save to Back button on Scripts editor
+- Added implicit save to Back button on Styles editor
+- Added new Entity Builder screen
+- Updated Designer to support Entities with drag and drop
+- Fixed issue with still being able to drag from Components tab when disabled
+- Fixed issue with scroll bars always showing (test on Mac) and Toolbox and other tabs were offset
+- Added release notes to wiki
 
 ##0.9.6
 - The scripts tab in the designer has been removed and added as a multi-select to Settings
