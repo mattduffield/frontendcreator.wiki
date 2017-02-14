@@ -85,6 +85,20 @@ function (that, V) {
 }
 ```
 
+### Available Dependencies
+
+The following are the Aurelia objects available for injection into your own Scripts:
+
+Dependency | Description 
+--- | --- 
+Router | References the aurelia-router
+EventAggregator | References the aurelia-event-aggregator
+HttpClient | References the aurelia-http-client
+HttpFetchClient | References the aurelia-fetch-client
+Notifier | References Notifier
+
+This list will continue to grow as we add more support.
+
 Refer to the [ REST API Screen Tutorial ](tutorials/randomuser-screen) for tutorial on doing this.
 
 [ <- Previous ](data-bind) | [ Home ](home) | [ Next -> ](data-form)
