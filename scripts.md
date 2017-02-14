@@ -6,11 +6,12 @@ There may come a time when you have a lot of complex logic or want to use a thir
 
 ## New Script
 
-When the screen loads, you are in the context of a new script. You can simply start typing in the editor. YOu can collapse the dock-panes at any time. It is important to provide Script Properties prior to saving the script. 
+When the screen loads, you are in the context of a new script. You can simply start typing in the editor. You can collapse the dock-panes at any time. It is important to provide Script Properties prior to saving the script. 
 
+* Script ID - this is readonly and simply represents the ID of the script
 * Script Name - this is the name of the script. Typically, you will want to use proper-case, e.g. `MyClass` for the name of the script. 
-* Description - this is just a general description of the script.
-* Script Icon - this is used when adding a script to a given screen.
+* Description - this is just a general description of the script
+* Script Icon - this is used to visually identify your script
 
 The following is a screen shot of the Script Properties:
 
@@ -26,7 +27,7 @@ As you can see, we are simply creating a standard ES6 class. When we save our sc
 
 ## Edit Script
 
-At any time, you can load any of the scripts listed from the left dock-pane by clicking on the open folder icon. Be sure to safe any of your changes prior to loading a new script or they will be lost.
+At any time, you can load any of the scripts listed from the left dock-pane by clicking on the open folder icon. Be sure to save any of your changes prior to loading a new script or they will be lost.
 
 ## Delete Script
 
@@ -101,4 +102,4 @@ This list will continue to grow as we add more support.
 
 Refer to the [ REST API Screen Tutorial ](tutorials/randomuser-screen) for tutorial on using dependency injection with your own scripts.
 
-[ <- Previous ](data-bind) | [ Home ](home) | [ Next -> ](data-form)
+[ <- Previous ](data-bind) | [ Home ](home) | [ Next -> ](styles)

@@ -10,6 +10,7 @@
 * [ Classes, Attributes, and Styles ](classes-attributes-styles)
 * [ Data Binding ](data-bind)
 * [ Scripts ](scripts)
+* [ Styles ](styles)
 * [ DataForm ](data-form)
 * [ Validator ](validator)
 * [ Composition ](composition)
