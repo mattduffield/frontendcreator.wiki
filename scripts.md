@@ -36,7 +36,7 @@ It is also possible to remove any scripts. Deleting a script here will not remov
 
 We have built our script and now want to use. Let's walk through how we can accomplish this. First, we will create a new screen called, `script-screen`. We will not add any elements to the screen but we will go to the Scripts tab on the left dock-pane and click the plus icon to add the `MyClass` script.
 
-The following is a screen shot of the `script-screen` with the `MyClass` script added to the bottom of the designer:
+The following is a screen shot of the Settings tab in the designer showing `MyClass` as a selected script:
 
 ![Script Reference](images/script-reference.png)
 
@@ -46,7 +46,7 @@ Let's now take a look at how we use our script from the Actions tab:
 
 As you can see, we have placed our code in the `attached` function. Next, we are simply creating a new instance of the `MyClass` object. 
 
-** All scripts are available off of the `Script` object literal.
+**Remember** All scripts are available off of the `Script` object literal.
 
 Once you save, you can then click on the Preview button and should get the following screenshot:
 
@@ -57,7 +57,7 @@ The script name is an important property. It is used as the name that is attache
 
 ## Dependency Inject
 
-Let's look at another use case. Say you want to use Aurelia's Event Aggregator and need it injected into your custom class. You can do this by simply adding the `@inject(...)` decorator above your class.
+Let's look at another use case. Say you want to use Aurelia's HttpClient and need it injected into your custom class. You can do this by simply adding the `@inject(...)` decorator above your class.
 
 ```javascript
 @inject(HttpClient)
@@ -67,5 +67,24 @@ class MyClass {
   }
 }
 ```
+
+You would then be able to use the HttpClient just like normal. 
+
+In order to get an instance of your MyClass, you need to call a special function from the Actions tab as follows:
+
+```javascript
+function (that, V) {
+  function attached() {
+    that.myClass = that.classBuilder(that.Script.MyClass,
+      that.Script.MyClass_inject);
+  }
+
+  return {
+    attached: attached
+  };
+}
+```
+
+Refer to the [ REST API Screen Tutorial ](tutorials/randomuser-screen) for tutorial on doing this.
 
 [ <- Previous ](data-bind) | [ Home ](home) | [ Next -> ](data-form)
