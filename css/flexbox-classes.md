@@ -136,4 +136,4 @@ align-self-stretch | { align-self: stretch; }
 
 You can still type in whatever class you like. This is just an added convenience to help you see what is available.
 
-[ <- Back ](classes-attributes-styles) | [ Home ](home)
+[ <- Back ](css) | [ Home ](home)
