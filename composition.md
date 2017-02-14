@@ -4,4 +4,8 @@ One thing that makes the FrontEnd Creator powerful is the ability to compose scr
 
 This provides for great reuse and flexibility. You will be able to create menu or navigation components that can be reused across all of your screens.
 
+Refer to the [ Container Part 1 ](tutorials/container-part-1), [ Container Part 3 ](tutorials/container-part-2), and [ Container Part 3 ](tutorials/container-part-3) tutorials for an idea of how you con compose your screens together.
+
+**Note** It is important to know that when you drag from the Components tab in the designer, you are really only adding the HTML. You will need to ensure all other settings are in place if the other screen set any Actions, Data, or Schema.
+
 [ <- Previous ](validator) | [ Home ](home) | [ Next -> ](notification)
