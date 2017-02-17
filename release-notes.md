@@ -1,5 +1,18 @@
 #Release Notes
 
+##0.9.8
+- Updated Project screen to have Project and Templates (Entity Builder, Scripts, and Styles)
+- Updated Entities tree under Entities tab in designer to have color
+- Designer, Entity Builder, Scripts, Styles, now all support sliders. Sliders only work when opened
+- Added flex-container custom element
+- Added dirty screen dialog to ask user if they want to save instead of auto saving. Just in case you want to ignore your changes
+- Added DOM tree to designer. This is still very experimental
+- All editor screens now use flex-container
+- Utilized TaskQueue in order to set focus once a new row has been added. Changes apply to Entity Builder
+- Data is now in sync in Entity Builder, Scripts, and Styles when you save a record and then try to reload it from the tree
+- If you click Load button in the Entity Builder, Scripts, or Styles, a dirty screen is checked before loading
+- If you click New button in the Entity Builder, Scripts, or Styles, a dirty screen is checked before loading
+
 ##0.9.7
 - In the designer, the Properties Grid is now clear out when a selected item is deleted
 - Removed `Save As` button from designer
