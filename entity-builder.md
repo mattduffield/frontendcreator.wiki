@@ -1,0 +1,134 @@
+# Entity Builder
+
+The entity builder allows you to quickly create domain models and map them to HTML elements for user entry. It is really meant to speed up your development process when it comes to creating forms. Here is a screenshot of the Dashboard, where you can see your projects and assets. The Entity Builder is under the assets:
+
+![Entity Builder Projects](images/entity-builder-projects.png)
+
+When you click on the Entity Builder button at the bottom of the screen, you will be presented wit the following screen:
+
+![Entity Builder](images/entity-builder.png)
+
+To begin creating a new entity, click on the `New` button on the top left part of the page. You should see some similar to the following. Here we have entered a few fields to give you an idea:
+
+![Entity Builder Form](images/entity-builder-form.png)
+
+When creating a field, you provide the following:
+
+- Name - this is used for both the label and binding of the field. The system will try to normalize the name with spacing if you use camel-casing
+- Type - you have the option of `String`, `Boolean`, or `Number`
+- Default Element - this determines what HTML element to use when creating the form in the designer
+- Required - this represents making the element required. This will change moving forward to work in conjunction with the `Validator`
+- Actions - this gives you the ability to delete the field
+
+Click the save button after you have entered the fields you like. Next, if you click on the Entity JSON tab, you should see the following:
+
+![Entity Builder JSON](images/entity-builder-json.png)
+
+Let's now shift gears and look at a simple screen where we want to use this capability. Consider the screenshot below:
+
+![Entity Builder Screen](images/entity-builder-screen.png)
+
+We are going to create a new screen, `my-contact` that will utilize the new Contact Entity we created. In case you have created a project, create one called, `Demo`. Next, add a screen called, `my-contact`. 
+
+![Entity Builder Screen](images/entity-builder-new-screen.png)
+
+Now, the designer should be loaded. Click on the Entities tab on the left-side and you should now see the `Contact Entity` we created.
+
+If you click on the label or icon, you should see the following:
+
+![Entity Builder Entities](images/entity-builder-entities.png)
+
+You will see color coding and symbols to represent the different data types that were selected when creating the entity. 
+
+If you click on the dropdown, you will be able to choose from the following different types of layout:
+
+- Form Edit - creates a form with editable elements
+- Form View - creates a form with non-editable elements
+- Table Edit - creates a table with editable elements
+- Table View  - creates a table with non-editable elements
+
+Let's keep the type with `Form Edit` and drag the entity onto our designer surface. You should now see the following:
+
+![Entity Builder Screen](images/entity-builder-screen.png)
+
+If you save and then click on the Preview tab on the right side, you should see something like the following:
+
+![Entity Builder Screen Preview](images/entity-builder-screen-preview.png)
+
+**Note** The system makes the assumption that you are binding to an object called, `currentItem`. You can change this and anything else to be sure that all is working properly. Also, the system puts placeholders for the Radio bindings and the Select option bindings. You will need to provide the valid objects in order for this to work properly. Sometimes, it is easier to adjust these settings by looking at the HTML tab.
+
+The following is a screenshot of the HTML tab:
+
+![Entity Builder HTML](images/entity-builder-html.png)
+
+Let's leave everything as the default and switch over to the Data tab and add the following:
+
+```javascript
+{
+  "genderList": [
+    "Male",
+    "Female"
+  ],
+  "isActiveList": [
+    "Yes",
+    "No"
+  ],
+  "currentItem": {
+    "firstname": "Matt",
+    "lastname": "Duffield",
+    "hasDependents": true,
+    "yearsExperience": 20,
+    "gender": "Male",
+    "isActive": "Yes"
+  }
+}
+```
+
+If you save and now click on the Preview tab, you shoud finally see the following:
+
+![Entity Builder Data](images/entity-builder-data.png)
+
+Okay, one last twist, let's delete what we have on the designer and drag a Table Edit layout this time. Your designer should look like the following:
+
+![Entity Builder Table Edit](images/entity-builder-table-edit.png)
+
+We will need to change our Data just a little in order to support rows of data instead of a single data object. Switch over to the Data tab and make sure it looks like the following:
+
+```javascript
+{
+  "genderList": [
+    "Male",
+    "Female"
+  ],
+  "isActiveList": [
+    "Yes",
+    "No"
+  ],
+  "currentList": [
+    {
+      "firstname": "Matt",
+      "lastname": "Duffield",
+      "hasDependents": true,
+      "yearsExperience": 20,
+      "gender": "Male",
+      "isActive": "Yes"
+    },
+    {
+      "firstname": "Veronica",
+      "lastname": "Duffield",
+      "hasDependents": false,
+      "yearsExperience": 3,
+      "gender": "Female",
+      "isActive": "No"
+    }
+  ]
+}
+```
+
+Now, save and click on the Preview tab. You may have to drag out the Preview panel so that the rows are all lined up correctly.
+
+![Entity Builder Table Edit Preview](images/entity-builder-table-edit-preview.png)
+
+Hopefully, you see how easy it is to make changes and adjustments to your screens with minimal coding.
+
+[ <- Previous ](flexbox) | [ Home ](home) | [ Next -> ](multilingual)

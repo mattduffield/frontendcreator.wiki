@@ -18,6 +18,7 @@
 * [ Notification ](notification)
 * [ Custom Elements ](custom-elements)
 * [ Flexbox ](flexbox)
+* [ Entity Builder ](entity-builder)
 * [ Multilingual ](multilingual)
 * [ Tutorials ](tutorials/tutorials)
 * [ CSS Classes ](css/css)
