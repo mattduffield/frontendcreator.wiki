@@ -18,5 +18,6 @@
 * [ Notification ](notification)
 * [ Custom Elements ](custom-elements)
 * [ Flexbox ](flexbox)
+* [ Multilingual ](multilingual)
 * [ Tutorials ](tutorials/tutorials)
 * [ CSS Classes ](css/css)
