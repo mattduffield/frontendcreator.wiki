@@ -92,6 +92,8 @@ Okay, one last twist, let's delete what we have on the designer and drag a Table
 
 ![Entity Builder Table Edit](images/entity-builder-table-edit.png)
 
+**Note:** You may encounter that drag and drop stops working. Simply save your changes and reload the screen. After you authenitcate, you will return right back where you were. We are working to correct this issue.
+
 We will need to change our Data just a little in order to support rows of data instead of a single data object. Switch over to the Data tab and make sure it looks like the following:
 
 ```javascript
