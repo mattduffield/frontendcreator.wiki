@@ -40,9 +40,9 @@ Now, if we switch back over to the `Settings` tab and change the `Language Mappi
 
 ![Multilingual Screen](images/multilingual-screen-preview-es.png)
 
-Hopefully, you can see the power of the Multilingual Builder. 
+This only works if you change your language preference at the operating system level. You will need to close all instance of the browser you are using for this to take effect. However, it is still pretty easy to test your languages. 
 
-**Note** We are working to try to make this a seemless experience. We will always load the language selected from the `Settings` tab. If you have provided the language that a user has set as their preferred language, then we will load it as well. We will always fallback to selected language from the `Settings` tab if the corresponding language cannot be found. 
+**Note** We detect the preferred language from the operating system the user is using. The browser then identifies this language and we try to load it if available. It is important that you have all related languages grouped to the same value so that the application can find the correct corresponding language. 
 
 
 [ <- Previous ](flexbox) | [ Home ](home) | [ Next -> ](tutorials/tutorials)
