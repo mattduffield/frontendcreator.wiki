@@ -2,6 +2,7 @@
 * [ Release Notes ](release-notes)
 * [ Home ](home)
 * [ Login ](login)
+* [ User Avatar ](user-avatar)
 * [ Projects ](projects)
 * [ Project Dashboard ](project-dashboard)
 * [ Screens ](screens)

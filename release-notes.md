@@ -1,5 +1,16 @@
 #Release Notes
 
+##0.9.9
+- Projects, Screens, Styles, Scripts, Entity Builder all have subtle cursor and background hover changes
+- Added Radio option to Entity Builder
+- Added Select option to Entity Builder
+- Added Market Place
+- Added ability to download from Market Place
+- Added ability to upload to Market Place
+- Added ability to set user avatar. This is used in Market Place and all screens
+- Created Multilingual Builder. This allows you to provide support for multiple languages using a simple convention. Please refer to the documentation for more information. FrontEnd Creator now supports: English, French, German, Italian, Portuguese, and Spanish. Please let me know if they translations are not correct
+- User Settings dialog now allows you to set an avatar by clicking on the avatar icon in the top right of the dialog. Please refer to the documentation for more information
+
 ##0.9.8
 - Updated Project screen to have Project and Templates (Entity Builder, Scripts, and Styles)
 - Updated Entities tree under Entities tab in designer to have color

@@ -80,4 +80,4 @@ For a list of Flexbox classes provided see [ Flexbox Classes ](flexbox-classes)
 ### Note
 Please refer to Flexbox documentation online for further understanding and usage of all the settings.
 
-[ <- Previous ](custom-elements) | [ Home ](home) | [ Next -> ](tutorials/tutorials)
+[ <- Previous ](custom-elements) | [ Home ](home) | [ Next -> ](multilingual)

@@ -33,4 +33,4 @@ You will also see a Feedback link. If you click on the link you will be presente
 You can determine what type of feedback as well as a description. Clicking the Submit button will persist the information to the database.
 
 
-[ Home ](home) | [ Next -> ](projects)
+[ Home ](home) | [ Next -> ](user-avatar)
