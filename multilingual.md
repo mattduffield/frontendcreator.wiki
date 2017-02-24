@@ -45,4 +45,4 @@ This only works if you change your language preference at the operating system l
 **Note** We detect the preferred language from the operating system the user is using. The browser then identifies this language and we try to load it if available. It is important that you have all related languages grouped to the same value so that the application can find the correct corresponding language. 
 
 
-[ <- Previous ](entity-bulder) | [ Home ](home) | [ Next -> ](tutorials/tutorials)
+[ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](tutorials/tutorials)
