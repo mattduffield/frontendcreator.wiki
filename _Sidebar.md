@@ -20,5 +20,6 @@
 * [ Flexbox ](flexbox)
 * [ Entity Builder ](entity-builder)
 * [ Multilingual ](multilingual)
+* [ Market Place ](market-place)
 * [ Tutorials ](tutorials/tutorials)
 * [ CSS Classes ](css/css)
