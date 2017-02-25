@@ -69,6 +69,9 @@ Let's now click the Back button and then go into the project you selected, we wi
 
 You can now launch the screen and begin editing or modifying it in the designer as a local copy. 
 
+![Market Place](images/market-place-designer.png)
+
+
 Hopefully, you see how easy it is to use the Market Place. This is just the beginning and we want to make this feature as polished as possible. We also want to allow for accessing the Market Place publically but only authenticated users would be able to download and clone an assets. You would still be able to preview any asset though.
 
 [ <- Previous ](multilingual) | [ Home ](home) | [ Next -> ](tutorials/tutorials)
