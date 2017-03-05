@@ -1,5 +1,16 @@
 #Release Notes
 
+##0.9.10
+- Added custom element support in designer. Please refer to the documentation for more information
+- Added caching via data-service to all views within FrontEnd Creator
+- Refactored Scripts loading in a screen to be in its own service
+- Refactored Styles loading in a screen to be in its own service
+- Refactored Language Mapping loading in a screen to be in its own service
+- Added Screen ID to screen dialog for quick reference
+- Corrected/Fixed bug with Firefox and script loading
+- Corrected/Fixed bug in designer after dragging panels; standard drag and drop failed to work
+- Corrected/Fixed bug with confirm delete dialog to display prompt message correctly
+
 ##0.9.9
 - Projects, Screens, Styles, Scripts, Entity Builder all have subtle cursor and background hover changes
 - Added Radio option to Entity Builder
