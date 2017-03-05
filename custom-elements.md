@@ -28,7 +28,7 @@ As you can see, once you save, the `Preview` tab renders the contents of the cus
 
 **Warning:** Currently, only the first **require** statement will be rendered when you preview. This is currently being worked on to support multiple custom elements.
 
-
+Now, if you were to change the `welcome` text, etc. and save. You would immediately get those changes the next time you rendered your new screen.
 
 
 [ <- Previous ](notification) | [ Home ](home) | [ Next -> ](flexbox)
