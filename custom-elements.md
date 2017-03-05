@@ -1,8 +1,13 @@
 # Custom Elements
 
-FrontEnd Creator comes ready with some already valuable custom elements to use right from the Toolbox. 
+**FrontEnd Creator** comes ready with some already valuable custom elements to use right from the Toolbox. 
 
 It is important to note that any screen that you create can be used in subsequent screens as custom elements as well.
+
+The following is a quick demo of using custom elements:
+
+![Custom Element](images/custom-element.gif)
+
 
 ## Overview
 
