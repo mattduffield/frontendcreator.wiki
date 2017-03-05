@@ -4,7 +4,31 @@ FrontEnd Creator comes ready with some already valuable custom elements to use r
 
 It is important to note that any screen that you create can be used in subsequent screens as custom elements as well.
 
-We will walk you through the steps to make use of this powerful feature.
+## Overview
+
+As you have already seen, it is possible to create a new screen with a hybrid of previosly saved screens by simply dragging and dropping the screen from the `Components` tab. This is great but the moment you drop the element on the designer surface, you know have a copy of the HTML and it becomes static. Also, if you had previously wired up any behavior, you will now need to refactor and have that behavior applied to the current screen's `Actions` tab.
+
+In Aurelia, custom elements provide great encapsulation of behavior and markup. This allows you, the developer, to create a custom element and use it on multiple views. Later, if you need to change its look and feel, you can simply update the custom element and all views using it will now have the update. 
+
+## Custom Element Workflow
+
+This is now possible with **FrontEnd Creator**. You can select any other screen to be used as a custom element under the `Settings` tab. There is a label, "Custom Elements" that allows you to select the screens you wish to use.
+
+The following is a screenshot with a screen selected:
+
+![Custom Element](images/custom-element-settings.png)
+
+Next, you will need to **require** the custom element, just as you would a standard Aurelia custom element. Then, you can simply use the element in your markup as show below:
+
+![Custom Element](images/custom-element-markup.png)
+
+As you can see, once you save, the `Preview` tab renders the contents of the custom element. 
+
+**Note:** The designer does not know how to render the custom element as it treats it as pure markup. 
+
+**Warning:** Currently, only the first **require** statement will be rendered when you preview. This is currently being worked on to support multiple custom elements.
+
+
 
 
 [ <- Previous ](notification) | [ Home ](home) | [ Next -> ](flexbox)
