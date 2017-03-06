@@ -39,4 +39,4 @@ The following animation demonstrates clicking on each button and see the notific
 ![Notification Animation](images/notification.gif)
 
 
-[ <- Previous ](composition) | [ Home ](home) | [ Next -> ](custom-elements)
+[ <- Previous ](composition) | [ Home ](home) | [ Next -> ](dialogs)

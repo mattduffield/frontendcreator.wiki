@@ -16,6 +16,7 @@
 * [ Validator ](validator)
 * [ Composition ](composition)
 * [ Notification ](notification)
+* [ Dialogs ](dialogs)
 * [ Custom Elements ](custom-elements)
 * [ Flexbox ](flexbox)
 * [ Entity Builder ](entity-builder)

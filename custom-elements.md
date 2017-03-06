@@ -36,4 +36,4 @@ As you can see, once you save, the `Preview` tab renders the contents of the cus
 Now, if you were to change the `welcome` text, etc. and save. You would immediately get those changes the next time you rendered your new screen.
 
 
-[ <- Previous ](notification) | [ Home ](home) | [ Next -> ](flexbox)
+[ <- Previous ](dialogs) | [ Home ](home) | [ Next -> ](flexbox)
