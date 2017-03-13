@@ -1,5 +1,8 @@
 #Release Notes
 
+##0.9.11
+- Added multi custom element support. Please refer to the documentation for more information
+
 ##0.9.10
 - Added custom element support in designer. Please refer to the documentation for more information
 - Added caching via data-service to all views within FrontEnd Creator
