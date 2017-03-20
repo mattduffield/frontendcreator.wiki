@@ -1,6 +1,9 @@
 #Release Notes
 
 ##0.9.11
+- Added menu builder. This tool generates an array of data that can be used in any type of menu you like. You simply bind to the data and then render it out as you like. It supports a custom display, along with an icon, and href for navigating. You can navigate to existing screens across all of your projects
+
+##0.9.11
 - Added multi custom element support. Please refer to the documentation for more information
 
 ##0.9.10
