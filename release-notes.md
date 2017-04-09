@@ -23,6 +23,7 @@
   - Ctrl|Cmd + F3 - Toggle the right panel in the designer or other tools
 - Menu Builder as been renamed to Navigation Builder. It now behaves more like the Aurelia Router. It is hierarchical to represent menu structures easier but is flattened at runtime for route creation
 - Multi-Lingual has been renamed to Translation Builder to try to be more consistent with the other tools available in FrontEnd Creator
+- Fixed bug when saving in any tool screen from the JSON tab. Previously, you had to switch back to the Form tab to get your changes to persist
 
 ##0.9.12
 - Added menu builder. This tool generates an array of data that can be used in any type of menu you like. You simply bind to the data and then render it out as you like. It supports a custom display, along with an icon, and href for navigating. You can navigate to existing screens across all of your projects
