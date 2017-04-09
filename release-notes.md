@@ -21,6 +21,8 @@
   - Ctrl|Cmd + F1 - Toggle the sidebar
   - Ctrl|Cmd + F2 - Toggle the left panel in the designer or other tools
   - Ctrl|Cmd + F3 - Toggle the right panel in the designer or other tools
+- Added ability to tag Projects
+- Added ability to tag Screens
 - Menu Builder as been renamed to Navigation Builder. It now behaves more like the Aurelia Router. It is hierarchical to represent menu structures easier but is flattened at runtime for route creation
 - Multi-Lingual has been renamed to Translation Builder to try to be more consistent with the other tools available in FrontEnd Creator
 - Fixed bug when saving in any tool screen from the JSON tab. Previously, you had to switch back to the Form tab to get your changes to persist
