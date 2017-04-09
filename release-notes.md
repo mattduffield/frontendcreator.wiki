@@ -1,6 +1,30 @@
 #Release Notes
 
-##0.9.11
+##0.9.13
+- Introduced new UI workflow for a easier user experience
+- Back button has been completely removed in all screens
+- Added shell host for FrontEnd Creator
+- Added top level menu in shell
+- Removed all screen menu redundancies. They now use the top level menu in the shell
+- Added sidebar for all navigation. You can now access this at anytime during your workflow. It has three widths: Wide, Narrow, and Collapsed
+- The new sidebar now hosts all of the FrontEnd Creator tools as well as list all projects and screens dynamically
+- Added a new home screen (This screen will be used to pin common work and to launch applications for review)
+- Added keyboard mnemonics for common actions using FrontEnd Creator. They are as follows:
+  - Ctrl|Cmd + S - Save
+  - Ctrl|Cmd + Up arrow - Move a selected element in the designer up
+  - Ctrl|Cmd + Down arrow - Move a selected element in the designer down
+  - Ctrl|Cmd + Keypad Plus - Creates a new record
+  - Ctrl|Cmd + Keypad Minus - Removes a selected element in the designer
+  - Ctrl|Cmd + E - Export from the designer
+  - Ctrl|Cmd + O - Preview from the designer in a new browser tab
+  - Ctrl|Cmd + S - Save
+  - Ctrl|Cmd + F1 - Toggle the sidebar
+  - Ctrl|Cmd + F2 - Toggle the left panel in the designer or other tools
+  - Ctrl|Cmd + F3 - Toggle the right panel in the designer or other tools
+- Menu Builder as been renamed to Navigation Builder. It now behaves more like the Aurelia Router. It is hierarchical to represent menu structures easier but is flattened at runtime for route creation
+- Multi-Lingual has been renamed to Translation Builder to try to be more consistent with the other tools available in FrontEnd Creator
+
+##0.9.12
 - Added menu builder. This tool generates an array of data that can be used in any type of menu you like. You simply bind to the data and then render it out as you like. It supports a custom display, along with an icon, and href for navigating. You can navigate to existing screens across all of your projects
 
 ##0.9.11
