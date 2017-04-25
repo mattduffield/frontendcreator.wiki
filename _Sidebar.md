@@ -23,7 +23,7 @@
 * [ Navigation Builder ](navigation-builder)
 * [ Application Export ](application-export)
 * [ Template Builder ](template-builder)
-* [ Translation Builder ](multilingual)
+* [ Translation Builder ](translation-builder)
 * [ Market Place ](market-place)
 * [ Tutorials ](tutorials/tutorials)
 * [ CSS Classes ](css/css)
