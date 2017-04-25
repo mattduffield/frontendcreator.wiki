@@ -158,18 +158,20 @@ We will need to change our Data just a little in order to support rows of data i
     "Yes",
     "No"
   ],
-  "currentList": [
+  "data": [
     {
-      "firstname": "Matt",
-      "lastname": "Duffield",
+      "id": 1,
+      "firstName": "Matt",
+      "lastName": "Duffield",
       "hasDependents": true,
       "yearsExperience": 20,
       "gender": "Male",
       "isActive": "Yes"
     },
     {
-      "firstname": "Veronica",
-      "lastname": "Duffield",
+      "id": 2,
+      "firstName": "Veronica",
+      "lastName": "Duffield",
       "hasDependents": false,
       "yearsExperience": 3,
       "gender": "Female",
