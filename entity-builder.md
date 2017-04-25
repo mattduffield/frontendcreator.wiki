@@ -138,7 +138,7 @@ Let's leave everything as the default and switch over to the Data tab and add th
 
 If you save and now click on the Preview tab, you shoud finally see the following:
 
-![Entity Builder Data](images/entity-builder-data.png)
+![Entity Builder Data](images/entity-builder-data-preview.png)
 
 Okay, one last twist, let's delete what we have on the designer and drag a Table Edit layout this time. Your designer should look like the following:
 
