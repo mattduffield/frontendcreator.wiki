@@ -2,6 +2,8 @@
 
 The following are steps required to use the frontendcreator-export repository to host files exported from FrontEnd Creator. 
 
+Before you begin, it is important that you have an application ready to export from **FrontEnd Creator**. This is accomplished by creating all the commensurate screens and then defining a navigation for them using the Navigation Builder. It is from the Navigation Builder that you export your application.
+
 1. Clone the GitHub repository: https://github.com/mattduffield/frontendcreator-export.git
 2. Run: 'npm install'
 3. Export the application using the Navigation Builder export button. (You may need to allow the browser to download the generated .zip file)
