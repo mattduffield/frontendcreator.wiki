@@ -1,6 +1,6 @@
 # Entity Builder
 
-The entity builder allows you to quickly create domain models and map them to HTML elements for user entry. It is really meant to speed up your development process when it comes to creating forms. Here is a screenshot of the Dashboard, where you can see your projects and assets. The Entity Builder is under the assets:
+The entity builder allows you to quickly create domain models and map them to HTML elements for user entry. It is really meant to speed up your development process when it comes to creating forms. Here is a screenshot of the Home screen where you can see all of the tools available on the left side:
 
 ![Entity Builder Home](images/entity-builder-home.png)
 
@@ -181,7 +181,7 @@ We will need to change our Data just a little in order to support rows of data i
 }
 ```
 
-Now, save and click on the Preview tab. You may have to drag out the Preview panel so that the rows are all lined up correctly.
+Now, save and click on the Preview tab. You may have to drag out the Properties vertical bar so that the rows are all lined up correctly.
 
 ![Entity Builder Table Edit Preview](images/entity-builder-table-edit-preview.png)
 
