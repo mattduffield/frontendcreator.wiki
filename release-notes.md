@@ -1,5 +1,19 @@
 #Release Notes
 
+##0.9.14
+- Added Template Builder for creating reusable templates. It has the ability to visualize the templates with dummy data as well as setting the number of records of data to test with.
+  - Added keyboard mnemonics for screen:
+    - Ctrl|Cmd + S - Save
+    - Ctrl|Cmd + Plus - New
+    - Ctrl|Cmd + R - Refresh template preview
+- Added Export capability at the application level. You use this by defining your routes and hierarchy with the Navigation Builder and then exporting a .zip file that represents all of the assets used for your application. You will be able to self-host the application using the FrontEnd Creator Export repository.
+- Added FrontEnd Creator Export repository on GitHub. You use this repository in conjunction with exporting your application for self-hosting.
+- Entity Builder has been expanded to support more default element types. These new types work together with the Template Builder for better semantic visualization. 
+- Entities tab, in the designer, now allows you to include/exclude fields using a checkbox. You can also reorder fields so that when you drag the Entity on the designer, it injects the correct fields in the correct order.
+- Fixed an issue with Scripts failing to load third-party JavaScript libraries. The way to load libraries has changed slightly, so be sure to review the docs on this.
+- Fixed an issue with the HTML Formatter when dragging an Entity from the entity tab onto the designer.
+- Fixed an issue with the entity tab filter not responding correctly.
+
 ##0.9.13
 - Introduced new UI workflow for a easier user experience
 - Back button has been completely removed in all screens
