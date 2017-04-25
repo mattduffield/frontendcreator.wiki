@@ -1,4 +1,4 @@
-#FrontEnd Creator - Application Export
+# FrontEnd Creator - Application Export
 
 The following are steps required to use the frontendcreator-export repository to host files exported from FrontEnd Creator. 
 
