@@ -1,6 +1,6 @@
 # Template Builder
 
-![Template Builder](wiki/images/template-builder.gif)
+![Template Builder](images/template-builder.gif)
 
 The template builder allows you to quickly create templates that work off of entities. To allow for the most flexibility, you must provide a sample entity. The easiest way to do this is create an entity first in the **Entity Builder** and then copy the JSON and simply paste it in the Sample Entity tab.
 
