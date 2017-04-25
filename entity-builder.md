@@ -2,7 +2,7 @@
 
 The entity builder allows you to quickly create domain models and map them to HTML elements for user entry. It is really meant to speed up your development process when it comes to creating forms. Here is a screenshot of the Dashboard, where you can see your projects and assets. The Entity Builder is under the assets:
 
-![Entity Builder Projects](images/entity-builder-projects.png)
+![Entity Builder Home](images/entity-builder-home.png)
 
 When you click on the Entity Builder button at the bottom of the screen, you will be presented wit the following screen:
 
@@ -97,13 +97,15 @@ If you click on the dropdown, you will be able to choose from the following diff
 - Table Edit - creates a table with editable elements
 - Table View  - creates a table with non-editable elements
 
-Let's keep the type with `Form Edit` and drag the entity onto our designer surface. You should now see the following:
+Select the type with `Form Edit` and drag the entity onto our designer surface. You should now see the following:
 
 ![Entity Builder Screen](images/entity-builder-screen.png)
 
 If you save and then click on the Preview tab on the right side, you should see something like the following:
 
 ![Entity Builder Screen Preview](images/entity-builder-screen-preview.png)
+
+You will notice that the *Gender* element is incomplete. This due to the fact that the HTML is expecting gender values. We will take of that in just a second.
 
 **Note** The system makes the assumption that you are binding to an object called, `currentItem`. You can change this and anything else to be sure that all is working properly. Also, the system puts placeholders for the Radio bindings and the Select option bindings. You will need to provide the valid objects in order for this to work properly. Sometimes, it is easier to adjust these settings by looking at the HTML tab.
 
@@ -124,8 +126,8 @@ Let's leave everything as the default and switch over to the Data tab and add th
     "No"
   ],
   "currentItem": {
-    "firstname": "Matt",
-    "lastname": "Duffield",
+    "firstName": "Matt",
+    "lastName": "Duffield",
     "hasDependents": true,
     "yearsExperience": 20,
     "gender": "Male",
@@ -184,3 +186,4 @@ Now, save and click on the Preview tab. You may have to drag out the Preview pan
 Hopefully, you see how easy it is to make changes and adjustments to your screens with minimal coding.
 
 [ <- Previous ](flexbox) | [ Home ](home) | [ Next -> ](navigation-builder)
+
