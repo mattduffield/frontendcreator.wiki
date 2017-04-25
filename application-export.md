@@ -19,3 +19,7 @@ Before you begin, it is important that you have an application ready to export f
 11. Update the `resources/index.js` file to include any custom elements, etc. you added.
 12. In the shell.html, add `require` tags for all of the styles in the styles folder.
 13. Run `au run` and test the web application.
+
+Congratulations, you now have the ability to self host your application!
+
+[ <- Previous ](navigation-builder) | [ Home ](home) | [ Next -> ](template-builder)

@@ -133,4 +133,4 @@ Now, save and click on the Preview tab. You may have to drag out the Preview pan
 
 Hopefully, you see how easy it is to make changes and adjustments to your screens with minimal coding.
 
-[ <- Previous ](flexbox) | [ Home ](home) | [ Next -> ](multilingual)
+[ <- Previous ](flexbox) | [ Home ](home) | [ Next -> ](navigation-builder)
