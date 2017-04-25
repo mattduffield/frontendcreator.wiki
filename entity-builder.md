@@ -20,6 +20,35 @@ When creating a field, you provide the following:
 - Required - this represents making the element required. This will change moving forward to work in conjunction with the `Validator`
 - Actions - this gives you the ability to delete the field
 
+The following is a table represents the options available for a string type:
+
+### String element types
+Name | Element | Preview Data
+---- | ------- | ------------
+TextBox | input[type='text'] | Random string
+Date | | input[type='date'] | Random date
+Email | input[type='email'] | Random email
+Password | input[type='password'] | Random password
+Color | input[type='color'] | Random color
+DateTime-Local | input[type='date'] | Random date
+Telephone | input[type='tel'] | Random telephone
+URL | input[type='url'] | Random url
+Radio | input[type='radio'] | Random radio values
+Select | select | Random select options
+Image Large | img | Random large image source
+Image Medium | img | Random medium image source
+Image | img | Random image source
+Name | input[type='text'] | Random person's name
+First Name | input[type='text'] | Random person's first name
+Last Name | input[type='text'] | Random person's last name
+Gender | input[type='radio'] | Random value between 'Male' and 'Female'
+Street | input[type='text'] | Random street address
+City | input[type='text'] | Random city
+State | input[type='text'] | Random state
+Zip | input[type='text'] | Random postal code
+
+
+
 Click the save button after you have entered the fields you like. Next, if you click on the Entity JSON tab, you should see the following:
 
 ![Entity Builder JSON](images/entity-builder-json.png)

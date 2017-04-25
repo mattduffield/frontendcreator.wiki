@@ -1,8 +1,10 @@
 # Template Builder
 
+The template builder allows you to quickly create templates that work off of entities. To allow for the most flexibility, you must provide a sample entity. The easiest way to do this is create an entity first in the **Entity Builder** and then copy the JSON and simply paste it in the Sample Entity tab.
+
 ![Template Builder](images/template-builder.gif)
 
-The template builder allows you to quickly create templates that work off of entities. To allow for the most flexibility, you must provide a sample entity. The easiest way to do this is create an entity first in the **Entity Builder** and then copy the JSON and simply paste it in the Sample Entity tab.
+As you can see from the animation above, it is very easy to make quick changes to your template and re-render them so that you can see what it looks like immediately. In the animation above, we are simply changing out some of the style settings but you could change out the HTML as well and test that.
 
 The Template tab allows you to create templates quickly and render them on the right side. You have the option to use placeholders for where string interpolation will occur or simply provide your own. 
 
@@ -27,6 +29,51 @@ After the properties section, you have the Preview section. It contains two butt
 * Refresh - this button will re-render the template and apply any data if any placeholders have been used. The mnemonic to execute this button is `Ctrl|Cmd + R`
 * Reload - this button will re-load data based on the `Number of Records` propertry. You still need to click the Refresh button to re-render the template with the new data. The mnemonic to execute this button is `Ctrl|Cmd + D`
 
+The template builder introduces a new concept called, **Placeholders**. This is how the template builder can remain generic and yet work with an existing entity to provide bindings on your templates when rendered. The following is an example of a template with several *placeholders*:
+
+```html
+<ul class="product-card grid">
+  <li class="card" repeat.for="item of data" with.bind="item">
+    <header title="$0">[0]</header>
+    <main title="$1">[1]</main>
+  </li>
+</ul>
+
+```
+
+This template has two placeholders for real data to be represented. We have a position in the *header* element as well as in the *main* element. Observe that we use the brackets `[<number>]` with an index position inside to identify the order of the values rendered.
+
+The template works in conjunction with an Entity. This is the reason for the Sample Entity tab. The following is the corresponding entity definition used with this template:
+
+```json
+{
+  "name": "product",
+  "fields": [
+    {
+      "name": "name",
+      "alt": "",
+      "type": "string",
+      "defaultElement": "name",
+      "includeField": true,
+      "isRequired": false,
+      "index": 0
+    },
+    {
+      "name": "description",
+      "alt": "",
+      "type": "string",
+      "defaultElement": "text",
+      "includeField": true,
+      "isRequired": false,
+      "index": 1
+    }
+  ]
+}
+```
+
+The important thing to note here is that we have two field entries. Each field has an `index` property. This should correspond to the *placeholder* you defined in template. So for the template markup we just saw, we are putting a string that represents a person name in the first (0) index position and a text string in second (1) index position.
+
+To understand what your options are a given field, please refer to the documentation on [ Entity Builder ](entity-builder) and look at the corresponding tables.
 
 
 [ <- Previous ](application-export) | [ Home ](home) | [ Next -> ](translation-builder)
