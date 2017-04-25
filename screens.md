@@ -4,7 +4,7 @@ After you have selected the project you want to work on, you will be presented w
 
 ![Screens screen](images/screens.png)
 
-## Add/Edit Screen Dialog
+## Add/Edit Project Dialog
 
 The following is a screen shot of the add/edit dialog that is displayed when you click on the + button or the cog icon:
 
