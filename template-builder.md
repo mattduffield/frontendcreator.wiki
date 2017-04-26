@@ -76,6 +76,7 @@ The important thing to note here is that we have two field entries. Each field h
 To understand what your options are a given field, please refer to the documentation on [ Entity Builder ](entity-builder) and look at the corresponding tables.
 
 ## Quick Start
+The following are the steps required to create a simple phone-card template:
 
 1. Create a new tempalte by click on the New button.
 1. Provide the name of the template: 'phone-card'
