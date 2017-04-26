@@ -90,6 +90,32 @@ Okay, let's take a stab of creating our own application. We are going to need to
     font-size: 16px;  
   }
 
+  .cm-loader-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(169,169, 169, .3);
+    z-index: 200;
+  }
+  .cm-loader {
+    position: absolute;
+    top: calc(50% - 68px);
+    left: calc(50% - 68px);
+    border: 16px solid #f3f3f3; 
+    border-top: 16px solid #63ccf5; /*#3498db;*/ /* Blue */
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    animation: spin 2s linear infinite;
+  }
+
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
   .cm-page {
     font-family: var(--page-card-font-family);
     font-size: 13px;
@@ -117,7 +143,6 @@ Okay, let's take a stab of creating our own application. We are going to need to
     font-family: var(--page-card-font-family);
     background-color: var(--white-bg-color);
     color: var(--page-color);
-    /*padding: 15px;*/
     border-color: var(--page-card-border-color);
     border-style: solid solid none;
     border-width: 1px 0;
@@ -261,6 +286,41 @@ Okay, let's take a stab of creating our own application. We are going to need to
   .link-block a {
     color: inherit;
   }
+
+  /* animate page transitions */
+  .au-enter-active {
+    -webkit-animation: fadeInRight 1s;
+    animation: fadeInRight 1s;
+  }
+
+  /* animation definitions */
+  @-webkit-keyframes fadeInRight {
+    0% {
+      opacity: 0;
+      -webkit-transform: translate3d(100%, 0, 0);
+      transform: translate3d(100%, 0, 0)
+    }
+    100% {
+      opacity: 1;
+      -webkit-transform: none;
+      transform: none
+    }
+  }
+
+  @keyframes fadeInRight {
+    0% {
+      opacity: 0;
+      -webkit-transform: translate3d(100%, 0, 0);
+      -ms-transform: translate3d(100%, 0, 0);
+      transform: translate3d(100%, 0, 0)
+    }
+    100% {
+      opacity: 1;
+      -webkit-transform: none;
+      -ms-transform: none;
+      transform: none
+    }
+  }
   ```
   You will notice that we are using some CSS3 variables. They should be support in all browsers.
 
@@ -286,12 +346,10 @@ From the navigation screenshot above, we are going to need to create five (5) sc
     <require from="cm-menu"></require>
 
     <sidebar class="flex-column-1 min-max-width-300 align-items-center justify-content-center">
-      menu...
-      <cm-menu></cm-menu>
+      <cm-menu class="flex-column-1"></cm-menu>
     </sidebar>
     <main class="drag-container drag-item flex-column-1 align-items-center justify-content-center">
-      main content here...
-      <router-view></router-view>
+      <router-view swap-order="after" class="flex-column-1"></router-view>
     </main>
   </div>
   ```
@@ -303,7 +361,11 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 6. Create another screen and call it, `cm-home`
 7. In the designer, add the following HTML:
   ```html
-  <h2 class="drag-container drag-item">Welcome to the Contact Manager!</h2>
+  <section class="cm-page-content au-animate drag-container drag-item">
+    <h2 class="drag-container drag-item">
+      Welcome to the Contact Manager!
+    </h2>
+  </section>
   ```
   Here is how the designer should appear:
 
@@ -319,17 +381,79 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   ![Template Builder](images/navigation-builder-contacts.png)
 
-11. Save your screen.
-12. Create another screen and call it, `cm-contact`
-13. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
+11. You will want to modify the HTML slightly by wrapping existing markup as follows:
+  ```html
+  <section class="cm-page-content au-animate drag-container drag-item">
+    <form class="drag-container drag-item"> 
+      <table class="table-condensed table"> 
+        <thead class="table-header-red"> 
+          <tr>  
+            <th class="">First Name
+            </th> 
+            <th>Last Name
+            </th> 
+            <th>Gender
+            </th> 
+          </tr> 
+        </thead> 
+        <tbody> 
+          <tr repeat.for="row of data" with.bind="row">  
+            <td class=""> 
+              <input type="text" id="firstName" class="form-control" value.bind="firstName"> 
+            </td> 
+            <td> 
+              <input type="text" id="lastName" class="form-control" value.bind="lastName"> 
+            </td> 
+            <td> 
+              <label for="${opt}" repeat.for="opt of genderList" class="margin-left-5 margin-right-10"> 
+                <input type="radio" id="${opt}" name="genderGroup${row.id}" model.bind="opt" checked.bind="gender">
+     ${opt} 
+              </label> 
+            </td> 
+          </tr> 
+        </tbody> 
+      </table> 
+    </form>
+  </section>
+  ```
+12. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
+13. Save your screen
+14. Create another screen and call it, `cm-contact`
+15. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
 
   Here is how the designer should appear:
 
   ![Template Builder](images/navigation-builder-contact.png)
 
-14. Save your screen.
-15. Create another screen and call it, `cm-menu`
-16. In the designer, add the following HTML:
+16. You will want to modify the HTML slightly by wrapping existing markup as follows:
+  ```html
+  <section class="cm-page-content au-animate drag-container drag-item">
+    <form class="drag-container drag-item">  
+      <div class="form-group"> 
+        <label for="firstName">First Name
+        </label> 
+        <input type="text" id="firstName" class="form-control" value.bind="currentItem.firstName"> 
+      </div> 
+      <div class="form-group"> 
+        <label for="lastName">Last Name
+        </label> 
+        <input type="text" id="lastName" class="form-control" value.bind="currentItem.lastName"> 
+      </div> 
+      <div class="form-group"> 
+        <h5>Gender
+        </h5> 
+        <label for="${opt}" repeat.for="opt of genderList" class="margin-left-5 margin-right-10"> 
+          <input type="radio" id="${opt}" name="genderGroup" value.bind="opt" checked.bind="currentItem.gender">
+     ${opt} 
+        </label> 
+      </div> 
+    </form>
+  </section>
+  ```
+17. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
+18. Save your screen
+19. Create another screen and call it, `cm-menu`
+20. In the designer, add the following HTML:
   ```html
   <ol class="cm-menu tree flex-column-1 drag-container drag-item">
     <li repeat.for="item of navigation" title="${item.display}" class="cm-menu-item">
@@ -364,7 +488,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
 
-17. In the actions tab, add the following JavaScript:
+21. In the actions tab, add the following JavaScript:
   ```javascript
   function (that, V) {
     
@@ -429,8 +553,8 @@ From the navigation screenshot above, we are going to need to create five (5) sc
     };
   }
   ```
-18. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
-19. Save your screen
+22. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
+23. Save your screen
 
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
