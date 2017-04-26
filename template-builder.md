@@ -133,23 +133,23 @@ The following are the steps required to create a simple phone-card template:
         border-radius: 10px;
       }
     </style>  
-    <section class="fec-phone-cards xfull-height">
+    <section class="fec-phone-cards">
       <li class="fec-phone-card" repeat.for="item of data" with.bind="item">
-        <div title="$1" class="margin-left-right-20">
+        <div class="margin-left-right-20">
           <h3 class="flex-row-1 justify-content-center">Incoming call...</h3>
         </div>
         <div title="$0" class="image padding-20 flex-row-1 justify-content-center">
           [0]
         </div>
-        <div title="$1" class="product margin-left-right-20">
+        <div class="product margin-left-right-20">
           <h3 class="flex-row-1 justify-content-center">John Doe</h3>
         </div>
-        <div title="$2" class="buttons margin-left-right-20 margin-bottom-10 flex-row-1 justify-content-center">
+        <div class="buttons margin-left-right-20 margin-bottom-10 flex-row-1 justify-content-center">
           <button class="green flat">Accept</button>
           <button class="red flat">Decline</button>
         </div>
       </li>
-    </section>  
+    </section>
   </div>
   ```
 7. Switch over to the Sample Entity tab and enter in the following:
@@ -176,6 +176,12 @@ The following are the steps required to create a simple phone-card template:
 That should do it! You should now have a template that looks something like the following with the exception of the image as it is random:
 
 ![Quick Start](images/entity-builder-quick-start.png)
+
+Notice, that we included some CSS to take advantage of the `title` attribute in the template. This allows to indicate *placeholders* that are substituted during the render phase from the sample entity. The following is the same screen but with the mouse hovering over the template:
+
+![Quick Start](images/entity-builder-quick-start-hover.png)
+
+As you can see, we see that there is a single *placeholder*. You can have as many placeholders as you like in a template. Just be sure that the corresponding entity has as many fields. Also remember that the index propertty of the fields is how the fields are ordered for matching the *placeholder* values.
 
 Hopefully, you see how easy it is to create templates and visualize them. In the future, we will have the **Template Builder** available to the designer surface so that you can quickly create really nice looking screen layouts!
 
