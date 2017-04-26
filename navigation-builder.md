@@ -45,8 +45,14 @@ As you can see from the screenshot above, we have a hierarchical menu representa
 
 You will also notice that we have an entry that is not included with the IsNav checkbox. This is due to the fact that the menu screen is not a route. We include it here so that when we export it is included as the list of screens to include.
 
-## Quick Start
-Okay, let's take a stab of creating our own application. We are going to need to create a single styles sheet so that we can reference it from our screens:
+## Contact Manager - Quick Start
+Okay, let's take a stab of creating our own application. The following is a screenshot of the final product that we are going to build:
+
+**TBD**
+
+## Styles
+
+We are going to need to create a single styles sheet so that we can reference it from our screens:
 
 1. Navigate to the Styles screen and create a new style and call it `contact-manager-style`
 2. In the Styles editor, add the following CSS:
