@@ -49,4 +49,282 @@ Okay, let's take a stab of creating our own application. From the example above,
 - contact - this will allow us to edit an individual contact
 - menu - this will be the application menu and will live in the shell
 
+We are also going to need to create a single styles sheet so that we can reference it from our screens:
+
+1. Navigate to the Styles screen and create a new style and call it `contact-manager-style`
+2. In the Styles editor, add the following CSS:
+  ```css
+  :root {
+    --page-bg-color: #f3f3f4;
+    --page-color: #676a6c;
+    --page-card-font-family: open sans,Helvetica Neue,Helvetica,Arial,sans-serif;
+    --page-card-border-color: #e7eaec;
+    --page-header-button-color: #a7b1c2;
+    --white-bg-color: #fff;
+    --menu-bg-color: #2f4050;
+    --menu-active-bg-color: #293846;
+    --menu-active-border-color: #63ccf5;
+    --menu-item-color: #a7b1c2;
+    --menu-item-active-color: #fff;
+    --wizard-header-active-bg-color: #0369b1;
+    --wizard-header-active-color: #333;
+    --wizard-header-bg-color: #f3f3f4;
+    --wizard-header-color: #a7b1c2;
+    --wizard-header-hover-bg-color: #00439b;
+    --wizard-progress-bar-bg-color: #0369b1;
+  }
+
+  html, body, .page-host {
+    height: 100%;
+    margin: 0;
+  }
+
+  .background-black { background-color: black; }
+  .background-lightgray { background-color: lightgray; }
+  .left-pane { 
+    background-color: black; 
+    color: white;
+  }
+  .badge-lg {
+    height: 45px;
+    width: 45px;
+    padding: 15px 20px;
+    border-radius: 50px !important;
+    font-size: 16px;  
+  }
+
+  .cm-page {
+    font-family: var(--page-card-font-family);
+    font-size: 13px;
+    background-color: var(--page-bg-color);
+    color: var(--page-color);
+  }
+  .cm-page-header {
+    min-height: 50px;
+    background-color: var(--white-bg-color);
+    color: var(--page-color);
+  }
+  .cm-page-header button:not(.btn-primary) {
+    color: var(--page-header-button-color);
+  }
+  .cm-page-header button:last-child {
+    margin-right: 40px;
+  }
+  .cm-page-content {
+    background-color: var(--white-bg-color);
+    color: var(--page-color);
+    padding: 15px;
+    margin: 20px;
+  }
+  .cm-page-card {
+    font-family: var(--page-card-font-family);
+    background-color: var(--white-bg-color);
+    color: var(--page-color);
+    /*padding: 15px;*/
+    border-color: var(--page-card-border-color);
+    border-style: solid solid none;
+    border-width: 1px 0;
+  }
+  .cm-page-card h2 {
+    font-family: var(--page-card-font-family);
+    font-weight: 100;
+    font-size: 24px;
+    color: var(--page-color);
+    line-height: 1.1;  
+  }
+  .cm-page-card input {
+    font-size: 14px;
+  }
+  .cm-page-card-title {
+    border-bottom: 1px solid var(--page-card-border-color);
+  }
+  .cm-page-card-title h5 {
+    padding: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+  }
+  .cm-page-card-content {
+    padding: 15px 20px 20px 20px;
+  }
+  .cm-menu-background {
+    background-color: var(--menu-bg-color);
+  }
+  .cm-menu-logo {
+    padding: 10px 0;
+    z-index: 1;
+  }
+  .cm-menu-logo img {
+    height:48px;
+    width:50%;
+    margin-left:25%;
+    margin-right:25%;
+    display:block;
+  }
+  .cm-menu-logo .logo-element {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--menu-item-active-color);
+    padding: 18px 0;
+  }
+  .cm-menu {
+    margin:0;
+    padding:0;
+    background-color: var(--menu-bg-color);
+    padding-left: 15px;
+  }
+  .cm-menu-item {
+    border-left: 4px solid transparent;
+    color: var(--menu-item-color);
+  }
+  .cm-menu-item a,
+  .cm-menu-item label {
+    padding: 7px 15px;
+    display: block;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .cm-menu-item a {
+    color: var(--menu-item-color);
+  }
+  .cm-menu-item:hover,
+  .cm-menu-item:hover>a,
+  .cm-menu-item:hover>div>a,
+  .cm-menu-item:hover>div>label {
+    background: var(--menu-active-bg-color);
+    color: var(--menu-item-active-color);
+  }
+  .cm-menu > .parent-active {
+    border-left: 4px solid var(--menu-active-border-color);
+    background: var(--menu-active-bg-color);
+  }
+  .cm-menu .item-active,
+  .cm-menu .item-active > a,
+  .cm-menu .item-active > label {
+    color: var(--menu-item-active-color);
+  }
+  .cm-menu .item-active,
+  .cm-menu .item-active * {
+    background: var(--menu-active-bg-color);
+  }
+
+  .count-info .label {
+    line-height: 12px;
+    padding: 2px 5px;
+    position: absolute;
+    right: 3px;
+    top: 6px;
+    font-weight: 600;
+    font-size: 10px;
+  }
+  .label-primary {
+    background-color: #ec721e;
+    color: var(--white-bg-color);
+  }
+  .cm-sidebar-narrow .menu-title {
+    font-size: 16px;
+  }
+  .cm-sidebar-narrow .cm-menu-item {
+    position: initial;
+  }
+  .cm-sidebar-narrow .cm-sub-menu {
+    position: absolute;
+    top: 120px;
+    left: 80px;
+    z-index: 99999;
+  }
+  .cm-sidebar-narrow .cm-menu>li>a>span,
+  .cm-sidebar-narrow .cm-menu>li>div>label>div>span,
+  .cm-sidebar-narrow .cm-menu>li>div>label>div>.cm-menu-caret {
+    display: none;
+  }
+  .cm-sidebar-narrow .cm-sub-menu {
+    min-width: 240px;
+  }
+  .cm-sidebar-narrow ol.tree li input:not(:checked) {
+    display: none;
+  }
+  .cm-sidebar-narrow .cm-sub-menu>li>a:active .cm-sidebar-narrow .cm-sub-menu {
+    display: none;
+  }
+  .dropdown-alerts {
+    margin-left: -123px;
+    width: 310px;
+    min-width: 0;
+    padding: 10px;
+  }
+  .link-block {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .nav.navbar-top-links .link-block a {
+    font-size: 12px;
+  }
+  .link-block a {
+    color: inherit;
+  }
+  ```
+  You will notice that we are using some CSS3 variables. They should be support in all browsers.
+
+Now let's move on and create our screens:
+
+1. Create a new screen and call it `shell`
+2. In the designer, add the following HTML:
+  ```html
+  <div class="drag-container drag-item flex-row full-height">
+    <sidebar class="flex-column-1 min-max-width-300 align-items-center justify-content-center">
+      menu...
+    </sidebar>
+    <div class="flex-column-1">
+      <header class="drag-container drag-item flex-row-none padding-10">
+        header content here...
+      </header>
+      <main class="drag-container drag-item flex-row-1 align-items-center justify-content-center">
+        main content here...
+      </main>
+    </div>
+  </div>
+  ```
+  This is just a start but we want to scaffold our screens out first. Here is how the designer should appear:
+
+  ![Template Builder](images/navigation-builder-shell.png)
+
+3. Create another screen and call it, `home`
+4. In the designer, add the following HTML:
+  ```html
+  <h2 class="drag-container drag-item">Welcome to the Contact Manager!</h2>
+  ```
+  Here is how the designer should appear:
+
+  ![Template Builder](images/navigation-builder-home.png)
+
+5. Create another screen and call it, `contacts`
+6. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
+
+  ![Template Builder](images/navigation-builder-contacts-entity.png)
+
+  Here is how the designer should appear:
+
+  ![Template Builder](images/navigation-builder-contacts.png)
+
+7. Create another screen and call it, `contact`
+8. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
+
+  Here is how the designer should appear:
+
+  ![Template Builder](images/navigation-builder-contact.png)
+
+9. Create another screen and call it, `menu`
+10. In the designer, add the following HTML:
+  ```html
+  <h2 class="drag-container drag-item">Welcome to the Contact Manager!</h2>
+  ```
+  Here is how the designer should appear:
+
+  ![Template Builder](images/navigation-builder-menu.png)
+
+  As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
+
+
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
