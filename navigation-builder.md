@@ -46,15 +46,7 @@ As you can see from the screenshot above, we have a hierarchical menu representa
 You will also notice that we have an entry that is not included with the IsNav checkbox. This is due to the fact that the menu screen is not a route. We include it here so that when we export it is included as the list of screens to include.
 
 ## Quick Start
-Okay, let's take a stab of creating our own application. From the example above, we are going to need to create five (5) screens:
-
-- shell - this will be our shell for the application. It will contain the custom element `router-view`
-- home - this is our home screen
-- contacts - this will display a list of contacts in a table
-- contact - this will allow us to edit an individual contact
-- menu - this will be the application menu and will live in the shell
-
-We are also going to need to create a single styles sheet so that we can reference it from our screens:
+Okay, let's take a stab of creating our own application. We are going to need to create a single styles sheet so that we can reference it from our screens:
 
 1. Navigate to the Styles screen and create a new style and call it `contact-manager-style`
 2. In the Styles editor, add the following CSS:
@@ -272,7 +264,16 @@ We are also going to need to create a single styles sheet so that we can referen
   ```
   You will notice that we are using some CSS3 variables. They should be support in all browsers.
 
-Now let's move on and create our screens. We are going to prefix all of our screens just to be sure that we don't have a naming collision with the default HTML elements:
+Now, let's move on and create our screens. We are going to prefix all of our screens just to be sure that we don't have a naming collision with the default HTML elements.
+
+From the navigation screenshot above, we are going to need to create five (5) screens:
+
+- shell - this will be our shell for the application. It will contain the custom element `router-view`
+- home - this is our home screen
+- contacts - this will display a list of contacts in a table
+- contact - this will allow us to edit an individual contact
+- menu - this will be the application menu and will live in the shell
+
 
 **NOTE: NEED TO CREATE MENU FIRST**
 
