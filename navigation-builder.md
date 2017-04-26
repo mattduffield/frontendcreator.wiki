@@ -278,6 +278,7 @@ Now let's move on and create our screens:
     <require from="menu"></require>
 
     <sidebar class="flex-column-1 min-max-width-300 align-items-center justify-content-center">
+      menu...
       <menu></menu>
     </sidebar>
     <main class="drag-container drag-item flex-column-1 align-items-center justify-content-center">
@@ -290,7 +291,7 @@ Now let's move on and create our screens:
 
   ![Template Builder](images/navigation-builder-shell.png)
 
-5. Save your screen.
+5. Save your screen
 6. Create another screen and call it, `home`
 7. In the designer, add the following HTML:
   ```html
@@ -299,7 +300,8 @@ Now let's move on and create our screens:
   Here is how the designer should appear:
 
   ![Template Builder](images/navigation-builder-home.png)
-8. Save your screen.
+
+8. Save your screen
 9. Create another screen and call it, `contacts`
 10. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
 
