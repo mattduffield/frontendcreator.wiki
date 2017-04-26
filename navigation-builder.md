@@ -7,11 +7,11 @@
 
 The navigation builder allows you to define your overall routes for your application. Although the navigation builder allows you to create hierarchical menus, it will always be flattened out when in order to define a set of routes that correspond to all screens in a given navigation.
 
-![Template Builder](images/navigation-builder.png)
+![Navigation Builder](images/navigation-builder.png)
 
 Let's first go over all of the components of the navigation builder. The navigation builder has the following properties:
 
-![Template Builder](images/navigation-builder-properties.png)
+![Navigation Builder](images/navigation-builder-properties.png)
 
 - Name - this is the name of the navigation. If you plan on exporting an application using the navigation builder, then this is going to be the name of the .zip file downloaded
 - Description - this is the description of the navigation
@@ -31,7 +31,7 @@ You have the following actions that you can perform on a navigation:
 
 Let's now take a look at the fields that make up an individual route: 
 
-![Template Builder](images/navigation-builder-routes.png)
+![Navigation Builder](images/navigation-builder-routes.png)
 
 - IsNav - this is a checkbox that determines if the route should be visible when creating a menu from the router
 - IsDefault - this indicates which of the routes is identified as the default route. **Note:** currently, you can check all routes with this value. Only one route should ever have this selected
@@ -48,7 +48,7 @@ You will also notice that we have an entry that is not included with the IsNav c
 ## Contact Manager - Quick Start
 Okay, let's take a stab of creating our own application. The following is a screenshot of the final product that we are going to build:
 
-**TBD**
+![Navigation Builder](images/navigation-builder-quick-start.gif)
 
 ### Styles
 
@@ -206,7 +206,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   ```
   Here is how the designer should appear:
 
-  ![Template Builder](images/navigation-builder-menu.png)
+  ![Navigation Builder](images/navigation-builder-menu.png)
 
   As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
 
@@ -233,7 +233,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   ```
   As you can see from above, we have a simple shell that has two columns. It also contains a reference to our `cm-menu` screen as a custom element. Finally, we also are referencing the `router-view` Aurelia custom element. Here is how the designer should appear:
 
-  ![Template Builder](images/navigation-builder-shell.png)
+  ![Navigation Builder](images/navigation-builder-shell.png)
 
 5. In the actions tab, add the following JavaScript:
   ```javascript
@@ -303,7 +303,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   ```
   Here is how the designer should appear:
 
-  ![Template Builder](images/navigation-builder-home.png)
+  ![Navigation Builder](images/navigation-builder-home.png)
 
 3. Save your screen
 
@@ -312,11 +312,11 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 1. Create another screen and call it, `cm-contacts`
 2. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
 
-  ![Template Builder](images/navigation-builder-contacts-entity.png)
+  ![Navigation Builder](images/navigation-builder-contacts-entity.png)
 
   Here is how the designer should appear:
 
-  ![Template Builder](images/navigation-builder-contacts.png)
+  ![Navigation Builder](images/navigation-builder-contacts.png)
 
 3. You will want to modify the HTML slightly by wrapping existing markup with the following section element:
   ```html
@@ -345,7 +345,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   Here is how the designer should appear:
 
-  ![Template Builder](images/navigation-builder-contact.png)
+  ![Navigation Builder](images/navigation-builder-contact.png)
 
 3. You will want to modify the HTML slightly by wrapping existing markup with the following section element:
   ```html
