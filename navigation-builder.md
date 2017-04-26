@@ -6,6 +6,8 @@ The navigation builder allows you to define your overall routes for your applica
 
 Let's first go over all of the components of the navigation builder. The navigation builder has the following properties:
 
+![Template Builder](images/navigation-builder-properties.png)
+
 - Name - this is the name of the navigation. If you plan on exporting an application using the navigation builder, then this is going to be the name of the .zip file downloaded
 - Description - this is the description of the navigation
 - Title - this is the title used in the `configureRouter` function to set the title of the application
@@ -22,6 +24,17 @@ You have the following actions that you can perform on a navigation:
 - Add new route - this allows you to add a new route at the level where the button is clicked
 - Delete route - this allows you to remove a route and all children at the level where the button is clicked
 
-Let's now 
+Let's now take a look at the fields that make up an individual route: 
+
+![Template Builder](images/navigation-builder-routes.png)
+
+- IsNav - this is a checkbox that determines if the route should be visible when creating a menu from the router
+- IsDefault - this indicates which of the routes is identified as the default route. **Note:** currently, you can check all routes with this value. Only one route should ever have this selected
+- Screen - this is a dropdown that lists all of your screens across all projects. You may have projects where you have created screens or dialogs that are common across all applications
+- Display - this is what is display in the menu
+- Icon - this is an icon that can be used for display in the menu or the screen. This defaults to the icon selected when creating the screen
+- Route - this is the route for the router. It defaults to the name of the screen
+- Href - this is the href for the router. It may not be necessary. It defaults to the name of the screen
+
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
