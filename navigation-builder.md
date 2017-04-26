@@ -325,7 +325,17 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   </section>
   ```
 4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
-5. Save your screen
+5. In the data tab, add the following JSON:
+  ```json
+  {
+    "genderList": [
+      "male",
+      "female"
+    ]
+  }
+  ```
+  We do this so that the radio options are created properly.
+6. Save your screen
 
 ### Contact screen
 
@@ -343,7 +353,17 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   </section>
   ```
 4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
-5. Save your screen
+5. In the data tab, add the following JSON:
+  ```json
+  {
+    "genderList": [
+      "male",
+      "female"
+    ]
+  }
+  ```
+  We do this so that the radio options are created properly.
+6. Save your screen
 
 ## Testing your application
 
@@ -423,31 +443,7 @@ We have come a long ways but we still need to have data. This next section will 
     };
   }
   ```
-4. In the data tab, add the following JSON:
-  ```json
-  {
-    "genderList": [
-      "male",
-      "female"
-    ]
-  }
-  ```
-  We do this so that the radio options are created properly.
-5. Save your screen
+4. Save your screen
 
-### Contact screen
-
-1. Load the `cm-contact` screen
-2. In the data tab, add the following JSON:
-  ```json
-  {
-    "genderList": [
-      "male",
-      "female"
-    ]
-  }
-  ```
-  We do this so that the radio options are created properly.
-3. Save your screen
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
