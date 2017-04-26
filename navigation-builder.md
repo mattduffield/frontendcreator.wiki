@@ -337,6 +337,8 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
 **NOTE: NEED TO CREATE MENU FIRST**
 
+## Shell screen
+
 1. Create a new screen and call it `cm-shell`
 2. In the settings tab, make sure that you include the `contact-manager-styles` under the Screen Styles field
 3. Also, make sure that you include `cm-menu` under the Custom Elements field
@@ -358,8 +360,11 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   ![Template Builder](images/navigation-builder-shell.png)
 
 5. Save your screen
-6. Create another screen and call it, `cm-home`
-7. In the designer, add the following HTML:
+
+## Home screen
+
+1. Create another screen and call it, `cm-home`
+2. In the designer, add the following HTML:
   ```html
   <section class="cm-page-content au-animate drag-container drag-item">
     <h2 class="drag-container drag-item">
@@ -371,9 +376,12 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   ![Template Builder](images/navigation-builder-home.png)
 
-8. Save your screen
-9. Create another screen and call it, `cm-contacts`
-10. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
+3. Save your screen
+
+## Contacts screen
+
+1. Create another screen and call it, `cm-contacts`
+2. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
 
   ![Template Builder](images/navigation-builder-contacts-entity.png)
 
@@ -381,7 +389,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   ![Template Builder](images/navigation-builder-contacts.png)
 
-11. You will want to modify the HTML slightly by wrapping existing markup as follows:
+3. You will want to modify the HTML slightly by wrapping existing markup as follows:
   ```html
   <section class="cm-page-content au-animate drag-container drag-item">
     <form class="drag-container drag-item"> 
@@ -416,16 +424,19 @@ From the navigation screenshot above, we are going to need to create five (5) sc
     </form>
   </section>
   ```
-12. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
-13. Save your screen
-14. Create another screen and call it, `cm-contact`
-15. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
+4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
+5. Save your screen
+
+## Contact screen
+
+1. Create another screen and call it, `cm-contact`
+2. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
 
   Here is how the designer should appear:
 
   ![Template Builder](images/navigation-builder-contact.png)
 
-16. You will want to modify the HTML slightly by wrapping existing markup as follows:
+3. You will want to modify the HTML slightly by wrapping existing markup as follows:
   ```html
   <section class="cm-page-content au-animate drag-container drag-item">
     <form class="drag-container drag-item">  
@@ -450,10 +461,13 @@ From the navigation screenshot above, we are going to need to create five (5) sc
     </form>
   </section>
   ```
-17. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
-18. Save your screen
-19. Create another screen and call it, `cm-menu`
-20. In the designer, add the following HTML:
+4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
+5. Save your screen
+
+## Menu screen
+
+1. Create another screen and call it, `cm-menu`
+2. In the designer, add the following HTML:
   ```html
   <ol class="cm-menu tree flex-column-1 drag-container drag-item">
     <li repeat.for="item of navigation" title="${item.display}" class="cm-menu-item">
@@ -488,7 +502,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
 
-21. In the actions tab, add the following JavaScript:
+3. In the actions tab, add the following JavaScript:
   ```javascript
   function (that, V) {
     
@@ -553,8 +567,8 @@ From the navigation screenshot above, we are going to need to create five (5) sc
     };
   }
   ```
-22. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
-23. Save your screen
+4. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
+5. Save your screen
 
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
