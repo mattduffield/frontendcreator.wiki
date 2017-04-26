@@ -50,7 +50,7 @@ Okay, let's take a stab of creating our own application. The following is a scre
 
 **TBD**
 
-## Styles
+### Styles
 
 We are going to need to create a single styles sheet so that we can reference it from our screens:
 
@@ -343,7 +343,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
 **NOTE: NEED TO CREATE MENU FIRST**
 
-## Shell screen
+### Shell screen
 
 1. Create a new screen and call it `cm-shell`
 2. In the settings tab, make sure that you include the `contact-manager-styles` under the Screen Styles field
@@ -367,7 +367,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
 5. Save your screen
 
-## Home screen
+### Home screen
 
 1. Create another screen and call it, `cm-home`
 2. In the designer, add the following HTML:
@@ -384,7 +384,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
 3. Save your screen
 
-## Contacts screen
+### Contacts screen
 
 1. Create another screen and call it, `cm-contacts`
 2. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
@@ -433,7 +433,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
 5. Save your screen
 
-## Contact screen
+### Contact screen
 
 1. Create another screen and call it, `cm-contact`
 2. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
@@ -470,7 +470,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
 5. Save your screen
 
-## Menu screen
+### Menu screen
 
 1. Create another screen and call it, `cm-menu`
 2. In the designer, add the following HTML:
