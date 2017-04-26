@@ -58,23 +58,14 @@ We are going to need to create a single styles sheet so that we can reference it
 2. In the Styles editor, add the following CSS:
   ```css
   :root {
-    --page-bg-color: #f3f3f4;
+    --page-bg-color: #fff;
     --page-color: #676a6c;
-    --page-card-font-family: open sans,Helvetica Neue,Helvetica,Arial,sans-serif;
-    --page-card-border-color: #e7eaec;
-    --page-header-button-color: #a7b1c2;
-    --white-bg-color: #fff;
-    --menu-bg-color: #2f4050;
-    --menu-active-bg-color: #293846;
-    --menu-active-border-color: #63ccf5;
-    --menu-item-color: #a7b1c2;
-    --menu-item-active-color: #fff;
-    --wizard-header-active-bg-color: #0369b1;
-    --wizard-header-active-color: #333;
-    --wizard-header-bg-color: #f3f3f4;
-    --wizard-header-color: #a7b1c2;
-    --wizard-header-hover-bg-color: #00439b;
-    --wizard-progress-bar-bg-color: #0369b1;
+    --page-border-color: lightgray;
+    --menu-bg-color: #33691E;
+    --menu-active-bg-color: #1B5E20;
+    --menu-active-border-color: #9CCC65;
+    --menu-item-color: #E0E0E0;
+    --menu-item-active-color: #9CCC65;
   }
 
   html, body, .page-host {
@@ -82,119 +73,16 @@ We are going to need to create a single styles sheet so that we can reference it
     margin: 0;
   }
 
-  .background-black { background-color: black; }
-  .background-lightgray { background-color: lightgray; }
-  .left-pane { 
-    background-color: black; 
-    color: white;
-  }
-  .badge-lg {
-    height: 45px;
-    width: 45px;
-    padding: 15px 20px;
-    border-radius: 50px !important;
-    font-size: 16px;  
-  }
-
-  .cm-loader-container {
-    position: absolute;
-    top: 0;
-    left: 0;
-    height: 100%;
-    width: 100%;
-    background-color: rgba(169,169, 169, .3);
-    z-index: 200;
-  }
-  .cm-loader {
-    position: absolute;
-    top: calc(50% - 68px);
-    left: calc(50% - 68px);
-    border: 16px solid #f3f3f3; 
-    border-top: 16px solid #63ccf5; /*#3498db;*/ /* Blue */
-    border-radius: 50%;
-    width: 120px;
-    height: 120px;
-    animation: spin 2s linear infinite;
-  }
-
-  @keyframes spin {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
-  }
-
   .cm-page {
-    font-family: var(--page-card-font-family);
-    font-size: 13px;
     background-color: var(--page-bg-color);
-    color: var(--page-color);
-  }
-  .cm-page-header {
-    min-height: 50px;
-    background-color: var(--white-bg-color);
-    color: var(--page-color);
-  }
-  .cm-page-header button:not(.btn-primary) {
-    color: var(--page-header-button-color);
-  }
-  .cm-page-header button:last-child {
-    margin-right: 40px;
-  }
-  .cm-page-content {
-    background-color: var(--white-bg-color);
     color: var(--page-color);
     padding: 15px;
     margin: 20px;
-  }
-  .cm-page-card {
-    font-family: var(--page-card-font-family);
-    background-color: var(--white-bg-color);
-    color: var(--page-color);
-    border-color: var(--page-card-border-color);
-    border-style: solid solid none;
-    border-width: 1px 0;
-  }
-  .cm-page-card h2 {
-    font-family: var(--page-card-font-family);
-    font-weight: 100;
-    font-size: 24px;
-    color: var(--page-color);
-    line-height: 1.1;  
-  }
-  .cm-page-card input {
-    font-size: 14px;
-  }
-  .cm-page-card-title {
-    border-bottom: 1px solid var(--page-card-border-color);
-  }
-  .cm-page-card-title h5 {
-    padding: 15px;
-    font-size: 14px;
-    font-weight: 600;
-    text-overflow: ellipsis;
-  }
-  .cm-page-card-content {
-    padding: 15px 20px 20px 20px;
+    border: 1px solid var(--page-border-color);
+    box-shadow: 5px 5px 5px var(--page-border-color);
   }
   .cm-menu-background {
     background-color: var(--menu-bg-color);
-  }
-  .cm-menu-logo {
-    padding: 10px 0;
-    z-index: 1;
-  }
-  .cm-menu-logo img {
-    height:48px;
-    width:50%;
-    margin-left:25%;
-    margin-right:25%;
-    display:block;
-  }
-  .cm-menu-logo .logo-element {
-    text-align: center;
-    font-size: 16px;
-    font-weight: 600;
-    color: var(--menu-item-active-color);
-    padding: 18px 0;
   }
   .cm-menu {
     margin:0;
@@ -236,63 +124,6 @@ We are going to need to create a single styles sheet so that we can reference it
   .cm-menu .item-active * {
     background: var(--menu-active-bg-color);
   }
-
-  .count-info .label {
-    line-height: 12px;
-    padding: 2px 5px;
-    position: absolute;
-    right: 3px;
-    top: 6px;
-    font-weight: 600;
-    font-size: 10px;
-  }
-  .label-primary {
-    background-color: #ec721e;
-    color: var(--white-bg-color);
-  }
-  .cm-sidebar-narrow .menu-title {
-    font-size: 16px;
-  }
-  .cm-sidebar-narrow .cm-menu-item {
-    position: initial;
-  }
-  .cm-sidebar-narrow .cm-sub-menu {
-    position: absolute;
-    top: 120px;
-    left: 80px;
-    z-index: 99999;
-  }
-  .cm-sidebar-narrow .cm-menu>li>a>span,
-  .cm-sidebar-narrow .cm-menu>li>div>label>div>span,
-  .cm-sidebar-narrow .cm-menu>li>div>label>div>.cm-menu-caret {
-    display: none;
-  }
-  .cm-sidebar-narrow .cm-sub-menu {
-    min-width: 240px;
-  }
-  .cm-sidebar-narrow ol.tree li input:not(:checked) {
-    display: none;
-  }
-  .cm-sidebar-narrow .cm-sub-menu>li>a:active .cm-sidebar-narrow .cm-sub-menu {
-    display: none;
-  }
-  .dropdown-alerts {
-    margin-left: -123px;
-    width: 310px;
-    min-width: 0;
-    padding: 10px;
-  }
-  .link-block {
-    font-size: 12px;
-    padding: 10px;
-  }
-  .nav.navbar-top-links .link-block a {
-    font-size: 12px;
-  }
-  .link-block a {
-    color: inherit;
-  }
-
   /* animate page transitions */
   .au-enter-active {
     -webkit-animation: fadeInRight 1s;
@@ -346,7 +177,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 1. Create another screen and call it, `cm-menu`
 2. In the designer, add the following HTML:
   ```html
-  <ol class="cm-menu tree flex-column-1 drag-container drag-item">
+  <ol class="cm-menu tree flex-column-1 drag-container drag-item padding-top-15">
     <li repeat.for="item of navigation" title="${item.display}" class="cm-menu-item">
       <a if.bind="item.routes.length == 0" href.bind="item.href" class="user-select-none">
         <i if.bind="item.icon" class="fa fa-${item.icon} fa-2x margin-right-10 pointer-events-none"></i>
@@ -363,7 +194,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
         <input ref="inputCheck" type="checkbox" id="${item.id}" class="cm-menu-parent pointer-events-none">
         <ol class="cm-sub-menu flex-column-1">
           <li show.bind="sub.nav" class="cm-menu-item field user-select-none" repeat.for="sub of item.routes">
-            <a href.bind="sub.href" class="user-select-none" click.delegate="actions.handleSubmenuClick($event)">
+            <a href.bind="sub.href" class="user-select-none">
               <i if.bind="sub.icon" class="fa fa-${sub.icon} fa-lg margin-right-10 pointer-events-none"></i>
               <span class="pointer-events-none">${sub.display}</span>
             </a>
@@ -379,7 +210,32 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
 
-3. In the actions tab, add the following JavaScript:
+3. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
+4. Save your screen
+
+### Shell screen
+
+1. Create a new screen and call it `cm-shell`
+2. In the settings tab, make sure you include `contact-manager-styles` under the Screen Styles field
+3. Also, make sure that you include `cm-menu` under the Custom Elements field
+4. In the designer, add the following HTML:
+  ```html
+  <div class="drag-container drag-item flex-row full-height">
+    <require from="cm-menu"></require>
+
+    <sidebar class="flex-column-1 min-max-width-300">
+      <cm-menu class="flex-column-1"></cm-menu>
+    </sidebar>
+    <main class="drag-container drag-item flex-column-1">
+      <router-view swap-order="after" class="flex-column-1"></router-view>
+    </main>
+  </div>
+  ```
+  As you can see from above, we have a simple shell that has two columns. It also contains a reference to our `cm-menu` screen as a custom element. Finally, we also are referencing the `router-view` Aurelia custom element. Here is how the designer should appear:
+
+  ![Template Builder](images/navigation-builder-shell.png)
+
+5. In the actions tab, add the following JavaScript:
   ```javascript
   function (that, V) {
     
@@ -391,8 +247,9 @@ From the navigation screenshot above, we are going to need to create five (5) sc
     function detached() {
       that.cmMenu.removeEventListener("click", that.actions.activateLink.bind(that));
     }
-    
+
     function activateLink(e) {
+      console.log('shell:activateLink', e);
       if (e.target.nodeName === "OL") return;
       let cls = that.cmMenu.querySelectorAll(".item-active, .parent-active");
       if (cls) {
@@ -423,60 +280,22 @@ From the navigation screenshot above, we are going to need to create five (5) sc
       return null;
     }
     
-    function handleSubmenuClick(e) {
-      let sb = document.querySelector("#sidebar-tab");
-      let target = e.target;
-      let inputParent = target.parentElement.parentElement.parentElement;
-      let ipt = inputParent.querySelector("input");
-      if (ipt && sb) {
-        if (sb.classList.contains("cm-sidebar-narrow")) {
-          ipt.checked = !ipt.checked;
-        }
-      }
-      return true;
-    }
-    
     return {
       attached: attached,
+      detached: detached,
       activateLink: activateLink,
-      findChildWithParentClass: findChildWithParentClass,
-      handleSubmenuClick: handleSubmenuClick
+      findChildWithParentClass: findChildWithParentClass
     };
   }
   ```
-4. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
-5. Save your screen
-
-### Shell screen
-
-1. Create a new screen and call it `cm-shell`
-2. In the settings tab, make sure that you include the `contact-manager-styles` under the Screen Styles field
-3. Also, make sure that you include `cm-menu` under the Custom Elements field
-4. In the designer, add the following HTML:
-  ```html
-  <div class="drag-container drag-item flex-row full-height">
-    <require from="cm-menu"></require>
-
-    <sidebar class="flex-column-1 min-max-width-300 align-items-center justify-content-center">
-      <cm-menu class="flex-column-1"></cm-menu>
-    </sidebar>
-    <main class="drag-container drag-item flex-column-1 align-items-center justify-content-center">
-      <router-view swap-order="after" class="flex-column-1"></router-view>
-    </main>
-  </div>
-  ```
-  As you can see from above, we have a simple shell that has two columns. It also contains a reference to our `cm-menu` screen as a custom element. Finally, we also are referencing the `router-view` Aurelia custom element. Here is how the designer should appear:
-
-  ![Template Builder](images/navigation-builder-shell.png)
-
-5. Save your screen
+6. Save your screen
 
 ### Home screen
 
 1. Create another screen and call it, `cm-home`
 2. In the designer, add the following HTML:
   ```html
-  <section class="cm-page-content au-animate drag-container drag-item">
+  <section class="cm-page flex-column-1 au-animate drag-container drag-item">
     <h2 class="drag-container drag-item">
       Welcome to the Contact Manager!
     </h2>
@@ -499,39 +318,10 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   ![Template Builder](images/navigation-builder-contacts.png)
 
-3. You will want to modify the HTML slightly by wrapping existing markup as follows:
+3. You will want to modify the HTML slightly by wrapping existing markup with the following section element:
   ```html
-  <section class="cm-page-content au-animate drag-container drag-item">
-    <form class="drag-container drag-item"> 
-      <table class="table-condensed table"> 
-        <thead class="table-header-red"> 
-          <tr>  
-            <th class="">First Name
-            </th> 
-            <th>Last Name
-            </th> 
-            <th>Gender
-            </th> 
-          </tr> 
-        </thead> 
-        <tbody> 
-          <tr repeat.for="row of data" with.bind="row">  
-            <td class=""> 
-              <input type="text" id="firstName" class="form-control" value.bind="firstName"> 
-            </td> 
-            <td> 
-              <input type="text" id="lastName" class="form-control" value.bind="lastName"> 
-            </td> 
-            <td> 
-              <label for="${opt}" repeat.for="opt of genderList" class="margin-left-5 margin-right-10"> 
-                <input type="radio" id="${opt}" name="genderGroup${row.id}" model.bind="opt" checked.bind="gender">
-     ${opt} 
-              </label> 
-            </td> 
-          </tr> 
-        </tbody> 
-      </table> 
-    </form>
+  <section class="cm-page flex-column-1 au-animate drag-container drag-item">
+    ...
   </section>
   ```
 4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
@@ -546,33 +336,118 @@ From the navigation screenshot above, we are going to need to create five (5) sc
 
   ![Template Builder](images/navigation-builder-contact.png)
 
-3. You will want to modify the HTML slightly by wrapping existing markup as follows:
+3. You will want to modify the HTML slightly by wrapping existing markup with the following section element:
   ```html
-  <section class="cm-page-content au-animate drag-container drag-item">
-    <form class="drag-container drag-item">  
-      <div class="form-group"> 
-        <label for="firstName">First Name
-        </label> 
-        <input type="text" id="firstName" class="form-control" value.bind="currentItem.firstName"> 
-      </div> 
-      <div class="form-group"> 
-        <label for="lastName">Last Name
-        </label> 
-        <input type="text" id="lastName" class="form-control" value.bind="currentItem.lastName"> 
-      </div> 
-      <div class="form-group"> 
-        <h5>Gender
-        </h5> 
-        <label for="${opt}" repeat.for="opt of genderList" class="margin-left-5 margin-right-10"> 
-          <input type="radio" id="${opt}" name="genderGroup" value.bind="opt" checked.bind="currentItem.gender">
-     ${opt} 
-        </label> 
-      </div> 
-    </form>
+  <section class="cm-page flex-column-1 au-animate drag-container drag-item">
+    ...
   </section>
   ```
 4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
 5. Save your screen
 
+## Testing your application
+
+We are now ready to test the application. It should look like the application from animation at the beginning of the Quick Start.
+
+In order to test your application, you will need to construct a URL that points to your application. You can achieve this by using the following steps:
+
+`http://frontendcreator.com/editor/0.9.14/?app=<navigationID>&db=frontendcreator`
+
+- You will need to replace the `navigationID` with the ID property from the Navigation screen. Currently, you can acces it by copying it from the JSON tab.
+- Also note, that the version of the editor may have changed.
+
+## Uh, there's no data...
+
+We have come a long ways but we still need to have data. This next section will get you setup with some random data for testing.
+
+### RandomUser script
+
+1. Create a new Script and call it, `RandomUser`
+2. Add the following JavaScript to the editor:
+  ```javascript
+  @inject(HttpFetchClient)
+  class RandomUser {
+    constructor(http) {
+      this.http = http;
+      this.baseUrl = `https://randomuser.me/`;
+      this.http.configure(config => {
+        config
+          .withBaseUrl(this.baseUrl)
+          .withDefaults({
+            headers: {
+              'Accept': 'application/json',
+              'X-Requested-With': 'Fetch'
+            }
+          });
+      });
+    }
+
+    getUsers(numberUsers = 10) {
+      let path = `api?nat=us&results=${numberUsers}`;
+      return this.http.fetch(path)
+        .then(response => response.json());
+    }
+  }
+
+  ``` 
+
+  This uses the HTTP Fetch client to grab data from the `randomuser.me` address. We will use this script in the Contacts screen.
+3. Save your script
+
+### Contacts screen
+
+1. Load the `cm-contacts` screen
+2. In the settings tab, make sure you include `RandomUser` under the Screen Scripts field
+3. In the actions tab, add the following JavaScript:
+  ```javascript
+  function (that, V) {
+    function attached() {
+      that.randomUser = that.classBuilder(that.Script.RandomUser,
+        that.Script.RandomUser_inject);
+      return that.randomUser.getUsers(5)
+        .then(data => {
+          let map = data.results.map((r,i) => {
+            return { 
+              id: i,
+              firstName: r.name.first,
+              lastName: r.name.last,
+              gender: r.gender
+            };
+          });
+          that.data = map;
+        });
+    }
+    
+    return {
+      attached: attached
+    };
+  }
+  ```
+4. In the data tab, add the following JSON:
+  ```json
+  {
+    "genderList": [
+      "male",
+      "female"
+    ]
+  }
+  ```
+  We do this so that the radio options are created properly.
+5. Save your screen
+
+### Contact screen
+
+1. Load the `cm-contact` screen
+2. In the data tab, add the following JSON:
+  ```json
+  {
+    "genderList": [
+      "male",
+      "female"
+    ]
+  }
+  ```
+  We do this so that the radio options are created properly.
+3. Save your screen
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
