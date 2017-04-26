@@ -1,5 +1,8 @@
 # Navigation Builder
 
+**THIS DOCUMENT IS STILL UNDER CONSTRUCTION. PLEASE WAIT UNTIL THIS HAS BEEN REMOVED TO TRY TO FOLLOW ANY STEPS PROVIDED**
+
+
 The navigation builder allows you to define your overall routes for your application. Although the navigation builder allows you to create hierarchical menus, it will always be flattened out when in order to define a set of routes that correspond to all screens in a given navigation.
 
 ![Template Builder](images/navigation-builder.png)
@@ -267,19 +270,21 @@ We are also going to need to create a single styles sheet so that we can referen
   ```
   You will notice that we are using some CSS3 variables. They should be support in all browsers.
 
-Now let's move on and create our screens:
+Now let's move on and create our screens. We are going to prefix all of our screens just to be sure that we don't have a naming collision with the default HTML elements:
 
-1. Create a new screen and call it `shell`
+**NOTE: NEED TO CREATE MENU FIRST**
+
+1. Create a new screen and call it `cm-shell`
 2. In the settings tab, make sure that you include the `contact-manager-styles` under the Screen Styles field
-3. Also, make sure that you include `menu` under the Custom Elements field
+3. Also, make sure that you include `cm-menu` under the Custom Elements field
 4. In the designer, add the following HTML:
   ```html
   <div class="drag-container drag-item flex-row full-height">
-    <require from="menu"></require>
+    <require from="cm-menu"></require>
 
     <sidebar class="flex-column-1 min-max-width-300 align-items-center justify-content-center">
       menu...
-      <menu></menu>
+      <cm-menu></cm-menu>
     </sidebar>
     <main class="drag-container drag-item flex-column-1 align-items-center justify-content-center">
       main content here...
@@ -287,12 +292,12 @@ Now let's move on and create our screens:
     </main>
   </div>
   ```
-  As you can see from above, we have a simple shell that has two columns. It also contains a reference to our `menu` screen as a custom element. Finally, we also are referencing the `router-view` Aurelia custom element. Here is how the designer should appear:
+  As you can see from above, we have a simple shell that has two columns. It also contains a reference to our `cm-menu` screen as a custom element. Finally, we also are referencing the `router-view` Aurelia custom element. Here is how the designer should appear:
 
   ![Template Builder](images/navigation-builder-shell.png)
 
 5. Save your screen
-6. Create another screen and call it, `home`
+6. Create another screen and call it, `cm-home`
 7. In the designer, add the following HTML:
   ```html
   <h2 class="drag-container drag-item">Welcome to the Contact Manager!</h2>
@@ -302,7 +307,7 @@ Now let's move on and create our screens:
   ![Template Builder](images/navigation-builder-home.png)
 
 8. Save your screen
-9. Create another screen and call it, `contacts`
+9. Create another screen and call it, `cm-contacts`
 10. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
 
   ![Template Builder](images/navigation-builder-contacts-entity.png)
@@ -312,7 +317,7 @@ Now let's move on and create our screens:
   ![Template Builder](images/navigation-builder-contacts.png)
 
 11. Save your screen.
-12. Create another screen and call it, `contact`
+12. Create another screen and call it, `cm-contact`
 13. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
 
   Here is how the designer should appear:
@@ -320,7 +325,7 @@ Now let's move on and create our screens:
   ![Template Builder](images/navigation-builder-contact.png)
 
 14. Save your screen.
-15. Create another screen and call it, `menu`
+15. Create another screen and call it, `cm-menu`
 16. In the designer, add the following HTML:
   ```html
   <ol class="cm-menu tree flex-column-1 drag-container drag-item">
