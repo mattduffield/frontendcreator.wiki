@@ -270,37 +270,37 @@ We are also going to need to create a single styles sheet so that we can referen
 Now let's move on and create our screens:
 
 1. Create a new screen and call it `shell`
-2. In the designer, add the following HTML:
+2. In the settings tab, make sure that you include the `contact-manager-styles` under the Screen Styles field
+3. Also, make sure that you include `menu` under the Custom Elements field
+4. In the designer, add the following HTML:
   ```html
   <div class="drag-container drag-item flex-row full-height">
     <sidebar class="flex-column-1 min-max-width-300 align-items-center justify-content-center">
       menu...
+      <menu></menu>
     </sidebar>
-    <div class="flex-column-1">
-      <header class="drag-container drag-item flex-row-none padding-10">
-        header content here...
-      </header>
-      <main class="drag-container drag-item flex-row-1 align-items-center justify-content-center">
-        main content here...
-      </main>
-    </div>
+    <main class="drag-container drag-item flex-column-1 align-items-center justify-content-center">
+      main content here...
+      <router-view></router-view>
+    </main>
   </div>
   ```
-  This is just a start but we want to scaffold our screens out first. Here is how the designer should appear:
+  As you can see from above, we have a simple shell that has two columns. It also contains a reference to our `menu` screen as a custom element. Finally, we also are referencing the `router-view` Aurelia custom element. Here is how the designer should appear:
 
   ![Template Builder](images/navigation-builder-shell.png)
-
-3. Create another screen and call it, `home`
-4. In the designer, add the following HTML:
+  
+4. Save your screen.
+5. Create another screen and call it, `home`
+6. In the designer, add the following HTML:
   ```html
   <h2 class="drag-container drag-item">Welcome to the Contact Manager!</h2>
   ```
   Here is how the designer should appear:
 
   ![Template Builder](images/navigation-builder-home.png)
-
-5. Create another screen and call it, `contacts`
-6. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
+7. Save your screen.
+8. Create another screen and call it, `contacts`
+9. In the designer use the Entities tab and select the Contact entity. Check the fields as shown below as well as pick `Table Edit` from the dropdown and drag onto the designer
 
   ![Template Builder](images/navigation-builder-contacts-entity.png)
 
@@ -308,15 +308,17 @@ Now let's move on and create our screens:
 
   ![Template Builder](images/navigation-builder-contacts.png)
 
-7. Create another screen and call it, `contact`
-8. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
+10. Save your screen.
+11. Create another screen and call it, `contact`
+12. In the designer, use the Entities tab and select Contact Entity. Check the fields as shown below as well as pick `Form Edit` from the dropdown and drag onto the designer
 
   Here is how the designer should appear:
 
   ![Template Builder](images/navigation-builder-contact.png)
 
-9. Create another screen and call it, `menu`
-10. In the designer, add the following HTML:
+13. Save your screen.
+14. Create another screen and call it, `menu`
+15. In the designer, add the following HTML:
   ```html
   <h2 class="drag-container drag-item">Welcome to the Contact Manager!</h2>
   ```
@@ -325,6 +327,7 @@ Now let's move on and create our screens:
   ![Template Builder](images/navigation-builder-menu.png)
 
   As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
+16. Save your screen.
 
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
