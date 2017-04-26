@@ -335,6 +335,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   }
   ```
   We do this so that the radio options are created properly.
+
 6. Save your screen
 
 ### Contact screen
@@ -363,6 +364,7 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   }
   ```
   We do this so that the radio options are created properly.
+
 6. Save your screen
 
 ## Testing your application
