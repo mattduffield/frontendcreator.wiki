@@ -75,5 +75,107 @@ The important thing to note here is that we have two field entries. Each field h
 
 To understand what your options are a given field, please refer to the documentation on [ Entity Builder ](entity-builder) and look at the corresponding tables.
 
+## Quick Start
+
+1. Create a new tempalte by click on the New button.
+1. Provide the name of the template: 'phone-card'
+1. Select 'Layout (Multiple Records)' for the Template Type
+1. Enter the number 10 for the Order
+1. Enter the number 1 for the Number of Records
+1. Add the following HTML for the Template:
+  ```html
+  <div>
+    <style>
+      section.fec-phone-cards {
+        min-height: 475px;
+      }
+      .fec-phone-card {
+        position: relative;
+        list-style: none;
+        max-height: 450px;
+        max-width: 300px;
+        background-color: #424242;
+        color: white;
+        margin-bottom: 15px;
+        display: grid;
+        grid-gap: 0;
+        grid-template-rows: 1fr 6fr 1fr 1fr;
+        box-shadow: 5px 5px 5px lightgray;
+      }
+      .fec-phone-card .image > img {
+        flex-shrink: 0;
+        min-width: 100%;
+        min-height: 100%;
+        border-radius: 150px;
+      }
+      .fec-phone-card .buttons > button {
+        margin: 10px;
+        width: 100px;
+        height: 40px;
+        font-size: large;
+      }
+      .fec-phone-card .green {
+        background-color: green;
+        color: white;
+      }
+      .fec-phone-card .red {
+        background-color: red;
+        color: white;
+      }
+      .fec-phone-card:hover [title]:before {
+        position:absolute;
+        float: left;
+        color: rgba(128,200,255,1.0); 
+        background-color: rgba(0,0,0,0.5); 
+        content: attr(title);
+        padding: 4px;
+        border-radius: 10px;
+      }
+    </style>  
+    <section class="fec-phone-cards xfull-height">
+      <li class="fec-phone-card" repeat.for="item of data" with.bind="item">
+        <div title="$1" class="margin-left-right-20">
+          <h3 class="flex-row-1 justify-content-center">Incoming call...</h3>
+        </div>
+        <div title="$0" class="image padding-20 flex-row-1 justify-content-center">
+          [0]
+        </div>
+        <div title="$1" class="product margin-left-right-20">
+          <h3 class="flex-row-1 justify-content-center">John Doe</h3>
+        </div>
+        <div title="$2" class="buttons margin-left-right-20 margin-bottom-10 flex-row-1 justify-content-center">
+          <button class="green flat">Accept</button>
+          <button class="red flat">Decline</button>
+        </div>
+      </li>
+    </section>  
+  </div>
+  ```
+1. Switch over to the Sample Entity tab and enter in the following:
+  ```json
+  {
+    "name": "phone-card",
+    "fields": [
+      {
+        "name": "poster",
+        "alt": "",
+        "type": "string",
+        "defaultElement": "imgLarge",
+        "includeField": true,
+        "isRequired": false,
+        "index": 0
+      }
+    ]
+  }
+  ```
+1. Next, click on the Refresh button to render the template
+1. You can change the Number of Records to see more of these templates and the click the Reload button followed by the Render button re-render the template
+1. Trying changing out some of the embedded styles and click the Refresh button to see them applied 
+
+That should do it! You should now have a template that looks something like the following with the exception of the image as it is random:
+
+![Quick Start](images/entity-builder-quick-start.png)
+
+Hopefully, you see how easy it is to create templates and visualize them. In the future, we will have the **Template Builder** available to the designer surface so that you can quickly create really nice looking screen layouts!
 
 [ <- Previous ](application-export) | [ Home ](home) | [ Next -> ](translation-builder)
