@@ -275,8 +275,9 @@ Now let's move on and create our screens:
 4. In the designer, add the following HTML:
   ```html
   <div class="drag-container drag-item flex-row full-height">
+    <require from="menu"></require>
+
     <sidebar class="flex-column-1 min-max-width-300 align-items-center justify-content-center">
-      menu...
       <menu></menu>
     </sidebar>
     <main class="drag-container drag-item flex-column-1 align-items-center justify-content-center">
