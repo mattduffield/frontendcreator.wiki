@@ -79,11 +79,11 @@ To understand what your options are a given field, please refer to the documenta
 The following are the steps required to create a simple phone-card template:
 
 1. Create a new tempalte by click on the New button.
-1. Provide the name of the template: 'phone-card'
-1. Select 'Layout (Multiple Records)' for the Template Type
-1. Enter the number 10 for the Order
-1. Enter the number 1 for the Number of Records
-1. Add the following HTML for the Template:
+2. Provide the name of the template: 'phone-card'
+3. Select 'Layout (Multiple Records)' for the Template Type
+4. Enter the number 10 for the Order
+5. Enter the number 1 for the Number of Records
+6. Add the following HTML for the Template:
   ```html
   <div>
     <style>
@@ -152,7 +152,7 @@ The following are the steps required to create a simple phone-card template:
     </section>  
   </div>
   ```
-1. Switch over to the Sample Entity tab and enter in the following:
+7. Switch over to the Sample Entity tab and enter in the following:
   ```json
   {
     "name": "phone-card",
@@ -169,9 +169,9 @@ The following are the steps required to create a simple phone-card template:
     ]
   }
   ```
-1. Next, click on the Refresh button to render the template
-1. You can change the Number of Records to see more of these templates and the click the Reload button followed by the Render button re-render the template
-1. Trying changing out some of the embedded styles and click the Refresh button to see them applied 
+8. Next, click on the Refresh button to render the template
+9. You can change the Number of Records to see more of these templates and the click the Reload button followed by the Render button re-render the template
+10. Trying changing out some of the embedded styles and click the Refresh button to see them applied 
 
 That should do it! You should now have a template that looks something like the following with the exception of the image as it is random:
 
