@@ -334,14 +334,118 @@ Now, let's move on and create our screens. We are going to prefix all of our scr
 
 From the navigation screenshot above, we are going to need to create five (5) screens:
 
+- menu - this will be the application menu and will live in the shell
 - shell - this will be our shell for the application. It will contain the custom element `router-view`
 - home - this is our home screen
 - contacts - this will display a list of contacts in a table
 - contact - this will allow us to edit an individual contact
-- menu - this will be the application menu and will live in the shell
 
 
-**NOTE: NEED TO CREATE MENU FIRST**
+### Menu screen
+
+1. Create another screen and call it, `cm-menu`
+2. In the designer, add the following HTML:
+  ```html
+  <ol class="cm-menu tree flex-column-1 drag-container drag-item">
+    <li repeat.for="item of navigation" title="${item.display}" class="cm-menu-item">
+      <a if.bind="item.routes.length == 0" href.bind="item.href" class="user-select-none">
+        <i if.bind="item.icon" class="fa fa-${item.icon} fa-2x margin-right-10 pointer-events-none"></i>
+        <span class="pointer-events-none">${item.display}</span>
+      </a>
+      <div if.bind="item.routes.length > 0" class="">
+        <label for="${item.id}" class="cm-menu-label user-select-none">
+          <div class="flex-row-1">
+            <i class="flex-row-none fa fa-${item.icon} fa-2x margin-right-10 pointer-events-none"></i>
+            <span class="flex-row-1 pointer-events-none">${item.display}</span>
+            <i class="cm-menu-caret fa ${inputCheck.checked ? 'fa-angle-down' : 'fa-angle-left'} pointer-events-none"></i>
+          </div>
+        </label>
+        <input ref="inputCheck" type="checkbox" id="${item.id}" class="cm-menu-parent pointer-events-none">
+        <ol class="cm-sub-menu flex-column-1">
+          <li show.bind="sub.nav" class="cm-menu-item field user-select-none" repeat.for="sub of item.routes">
+            <a href.bind="sub.href" class="user-select-none" click.delegate="actions.handleSubmenuClick($event)">
+              <i if.bind="sub.icon" class="fa fa-${sub.icon} fa-lg margin-right-10 pointer-events-none"></i>
+              <span class="pointer-events-none">${sub.display}</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </li>
+  </ol>
+  ```
+  Here is how the designer should appear:
+
+  ![Template Builder](images/navigation-builder-menu.png)
+
+  As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
+
+3. In the actions tab, add the following JavaScript:
+  ```javascript
+  function (that, V) {
+    
+    function attached() {
+      that.cmMenu = document.querySelector(".cm-menu");
+      that.cmMenu.addEventListener("click", that.actions.activateLink.bind(that));
+    }
+    
+    function detached() {
+      that.cmMenu.removeEventListener("click", that.actions.activateLink.bind(that));
+    }
+    
+    function activateLink(e) {
+      if (e.target.nodeName === "OL") return;
+      let cls = that.cmMenu.querySelectorAll(".item-active, .parent-active");
+      if (cls) {
+        cls.forEach(item => {
+          item.classList.remove("item-active");
+          item.classList.remove("parent-active");
+        });
+      }
+      if (e.target.nodeName === "INPUT") {
+        e.target.parentElement.classList.add("item-active");
+      } else {
+        e.target.classList.add("item-active");
+      }
+
+      let parent = that.actions.findChildWithParentClass(e.target, "cm-menu");
+      if (parent) {
+        parent.classList.add("parent-active");
+      }
+      return true;
+    }
+    
+    function findChildWithParentClass(target, cls) {
+      let node = target;
+      while (node.parentElement != null) {
+        if (node.parentElement.classList.contains(cls)) return node;
+        node = node.parentElement;
+      }
+      return null;
+    }
+    
+    function handleSubmenuClick(e) {
+      let sb = document.querySelector("#sidebar-tab");
+      let target = e.target;
+      let inputParent = target.parentElement.parentElement.parentElement;
+      let ipt = inputParent.querySelector("input");
+      if (ipt && sb) {
+        if (sb.classList.contains("cm-sidebar-narrow")) {
+          ipt.checked = !ipt.checked;
+        }
+      }
+      return true;
+    }
+    
+    return {
+      attached: attached,
+      activateLink: activateLink,
+      findChildWithParentClass: findChildWithParentClass,
+      handleSubmenuClick: handleSubmenuClick
+    };
+  }
+  ```
+4. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
+5. Save your screen
 
 ### Shell screen
 
@@ -468,112 +572,6 @@ From the navigation screenshot above, we are going to need to create five (5) sc
   </section>
   ```
 4. By wrapping the markup, we are able to automatically enlist into Aurelia's CSS animation
-5. Save your screen
-
-### Menu screen
-
-1. Create another screen and call it, `cm-menu`
-2. In the designer, add the following HTML:
-  ```html
-  <ol class="cm-menu tree flex-column-1 drag-container drag-item">
-    <li repeat.for="item of navigation" title="${item.display}" class="cm-menu-item">
-      <a if.bind="item.routes.length == 0" href.bind="item.href" class="user-select-none">
-        <i if.bind="item.icon" class="fa fa-${item.icon} fa-2x margin-right-10 pointer-events-none"></i>
-        <span class="pointer-events-none">${item.display}</span>
-      </a>
-      <div if.bind="item.routes.length > 0" class="">
-        <label for="${item.id}" class="cm-menu-label user-select-none">
-          <div class="flex-row-1">
-            <i class="flex-row-none fa fa-${item.icon} fa-2x margin-right-10 pointer-events-none"></i>
-            <span class="flex-row-1 pointer-events-none">${item.display}</span>
-            <i class="cm-menu-caret fa ${inputCheck.checked ? 'fa-angle-down' : 'fa-angle-left'} pointer-events-none"></i>
-          </div>
-        </label>
-        <input ref="inputCheck" type="checkbox" id="${item.id}" class="cm-menu-parent pointer-events-none">
-        <ol class="cm-sub-menu flex-column-1">
-          <li show.bind="sub.nav" class="cm-menu-item field user-select-none" repeat.for="sub of item.routes">
-            <a href.bind="sub.href" class="user-select-none" click.delegate="actions.handleSubmenuClick($event)">
-              <i if.bind="sub.icon" class="fa fa-${sub.icon} fa-lg margin-right-10 pointer-events-none"></i>
-              <span class="pointer-events-none">${sub.display}</span>
-            </a>
-          </li>
-        </ol>
-      </div>
-    </li>
-  </ol>
-  ```
-  Here is how the designer should appear:
-
-  ![Template Builder](images/navigation-builder-menu.png)
-
-  As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
-
-3. In the actions tab, add the following JavaScript:
-  ```javascript
-  function (that, V) {
-    
-    function attached() {
-      that.cmMenu = document.querySelector(".cm-menu");
-      that.cmMenu.addEventListener("click", that.actions.activateLink.bind(that));
-    }
-    
-    function detached() {
-      that.cmMenu.removeEventListener("click", that.actions.activateLink.bind(that));
-    }
-    
-    function activateLink(e) {
-      if (e.target.nodeName === "OL") return;
-      let cls = that.cmMenu.querySelectorAll(".item-active, .parent-active");
-      if (cls) {
-        cls.forEach(item => {
-          item.classList.remove("item-active");
-          item.classList.remove("parent-active");
-        });
-      }
-      if (e.target.nodeName === "INPUT") {
-        e.target.parentElement.classList.add("item-active");
-      } else {
-        e.target.classList.add("item-active");
-      }
-
-      let parent = that.actions.findChildWithParentClass(e.target, "cm-menu");
-      if (parent) {
-        parent.classList.add("parent-active");
-      }
-      return true;
-    }
-    
-    function findChildWithParentClass(target, cls) {
-      let node = target;
-      while (node.parentElement != null) {
-        if (node.parentElement.classList.contains(cls)) return node;
-        node = node.parentElement;
-      }
-      return null;
-    }
-    
-    function handleSubmenuClick(e) {
-      let sb = document.querySelector("#sidebar-tab");
-      let target = e.target;
-      let inputParent = target.parentElement.parentElement.parentElement;
-      let ipt = inputParent.querySelector("input");
-      if (ipt && sb) {
-        if (sb.classList.contains("cm-sidebar-narrow")) {
-          ipt.checked = !ipt.checked;
-        }
-      }
-      return true;
-    }
-    
-    return {
-      attached: attached,
-      activateLink: activateLink,
-      findChildWithParentClass: findChildWithParentClass,
-      handleSubmenuClick: handleSubmenuClick
-    };
-  }
-  ```
-4. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
 5. Save your screen
 
 
