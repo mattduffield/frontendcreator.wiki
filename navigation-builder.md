@@ -323,13 +323,39 @@ Now let's move on and create our screens:
 15. Create another screen and call it, `menu`
 16. In the designer, add the following HTML:
   ```html
-  <h2 class="drag-container drag-item">Welcome to the Contact Manager!</h2>
+  <ol class="cm-menu tree flex-column-1 drag-container drag-item">
+    <li repeat.for="item of navigation" title="${item.display}" class="cm-menu-item">
+      <a if.bind="item.routes.length == 0" href.bind="item.href" class="user-select-none">
+        <i if.bind="item.icon" class="fa fa-${item.icon} fa-2x margin-right-10 pointer-events-none"></i>
+        <span class="pointer-events-none">${item.display}</span>
+      </a>
+      <div if.bind="item.routes.length > 0" class="">
+        <label for="${item.id}" class="cm-menu-label user-select-none">
+          <div class="flex-row-1">
+            <i class="flex-row-none fa fa-${item.icon} fa-2x margin-right-10 pointer-events-none"></i>
+            <span class="flex-row-1 pointer-events-none">${item.display}</span>
+            <i class="cm-menu-caret fa ${inputCheck.checked ? 'fa-angle-down' : 'fa-angle-left'} pointer-events-none"></i>
+          </div>
+        </label>
+        <input ref="inputCheck" type="checkbox" id="${item.id}" class="cm-menu-parent pointer-events-none">
+        <ol class="cm-sub-menu flex-column-1">
+          <li show.bind="sub.nav" class="cm-menu-item field user-select-none" repeat.for="sub of item.routes">
+            <a href.bind="sub.href" class="user-select-none" click.delegate="actions.handleSubmenuClick($event)">
+              <i if.bind="sub.icon" class="fa fa-${sub.icon} fa-lg margin-right-10 pointer-events-none"></i>
+              <span class="pointer-events-none">${sub.display}</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </li>
+  </ol>
   ```
   Here is how the designer should appear:
 
   ![Template Builder](images/navigation-builder-menu.png)
 
   As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
+
 17. In the actions tab, add the following JavaScript:
   ```javascript
   function (that, V) {
@@ -395,7 +421,8 @@ Now let's move on and create our screens:
     };
   }
   ```
-18. Save your screen.
+18. In the settings tab, make sure that you include `contact-manager` under the Navigation field. It uses the navigation object to create the menu dynamically
+19. Save your screen
 
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
