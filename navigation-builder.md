@@ -327,7 +327,72 @@ Now let's move on and create our screens:
   ![Template Builder](images/navigation-builder-menu.png)
 
   As you can see, you really cannot see much from the designer perspective as the menu is really data-driven.
-17. Save your screen.
+17. In the actions tab, add the following JavaScript:
+  ```javascript
+  function (that, V) {
+    
+    function attached() {
+      that.cmMenu = document.querySelector(".cm-menu");
+      that.cmMenu.addEventListener("click", that.actions.activateLink.bind(that));
+    }
+    
+    function detached() {
+      that.cmMenu.removeEventListener("click", that.actions.activateLink.bind(that));
+    }
+    
+    function activateLink(e) {
+      if (e.target.nodeName === "OL") return;
+      let cls = that.cmMenu.querySelectorAll(".item-active, .parent-active");
+      if (cls) {
+        cls.forEach(item => {
+          item.classList.remove("item-active");
+          item.classList.remove("parent-active");
+        });
+      }
+      if (e.target.nodeName === "INPUT") {
+        e.target.parentElement.classList.add("item-active");
+      } else {
+        e.target.classList.add("item-active");
+      }
+
+      let parent = that.actions.findChildWithParentClass(e.target, "cm-menu");
+      if (parent) {
+        parent.classList.add("parent-active");
+      }
+      return true;
+    }
+    
+    function findChildWithParentClass(target, cls) {
+      let node = target;
+      while (node.parentElement != null) {
+        if (node.parentElement.classList.contains(cls)) return node;
+        node = node.parentElement;
+      }
+      return null;
+    }
+    
+    function handleSubmenuClick(e) {
+      let sb = document.querySelector("#sidebar-tab");
+      let target = e.target;
+      let inputParent = target.parentElement.parentElement.parentElement;
+      let ipt = inputParent.querySelector("input");
+      if (ipt && sb) {
+        if (sb.classList.contains("cm-sidebar-narrow")) {
+          ipt.checked = !ipt.checked;
+        }
+      }
+      return true;
+    }
+    
+    return {
+      attached: attached,
+      activateLink: activateLink,
+      findChildWithParentClass: findChildWithParentClass,
+      handleSubmenuClick: handleSubmenuClick
+    };
+  }
+  ```
+18. Save your screen.
 
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
