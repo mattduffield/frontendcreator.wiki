@@ -12,6 +12,8 @@ To begin creating a new entity, click on the `New` button on the top left part o
 
 ![Entity Builder Form](images/entity-builder-form.png)
 
+Take a second and use the preceding screenshot to duplicate the same entity on your screen.
+
 When creating a field, you provide the following:
 
 - Name - this is used for both the label and binding of the field. The system will try to normalize the name with spacing if you use camel-casing
