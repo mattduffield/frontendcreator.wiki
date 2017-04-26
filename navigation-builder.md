@@ -36,5 +36,17 @@ Let's now take a look at the fields that make up an individual route:
 - Route - this is the route for the router. It defaults to the name of the screen
 - Href - this is the href for the router. It may not be necessary. It defaults to the name of the screen
 
+As you can see from the screenshot above, we have a hierarchical menu representation that we want our application to use. You will also notice that we have a `Contacts` route entry that is not a screen but a parent to children. In this way, the `Contacts` entry is ignored in the router but is present in the menu. 
+
+You will also notice that we have an entry that is not included with the IsNav checkbox. This is due to the fact that the menu screen is not a route. We include it here so that when we export it is included as the list of screens to include.
+
+## Quick Start
+Okay, let's take a stab of creating our own application. From the example above, we are going to need to create five (5) screens:
+
+- shell - this will be our shell for the application. It will contain the custom element `router-view`
+- home - this is our home screen
+- contacts - this will display a list of contacts in a table
+- contact - this will allow us to edit an individual contact
+- menu - this will be the application menu and will live in the shell
 
 [ <- Previous ](entity-builder) | [ Home ](home) | [ Next -> ](application-export)
